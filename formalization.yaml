@@ -18,12 +18,12 @@ sources:
   - title: "Exact Block Simulation Without Communication: Disproof of a Conjecture of Berg, Shayevitz, Kim, and Wang"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1906-06970-exact-block-simulation"
+    id: "https://doi.org/10.5281/zenodo.25369458"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-1906-06970-exact-block-simulation"
+    location: "https://doi.org/10.5281/zenodo.25369458"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding. All 6 compared theorems (6 of 6 claims, zero external barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding. All 6 compared theorems (6 of 6 claims, zero external barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1906-06970-exact-block-simulation."
   - title: "Distributed Source Simulation With No Communication"
     authors:
       - "Tomer Berg"
