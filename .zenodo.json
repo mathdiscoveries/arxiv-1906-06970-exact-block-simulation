@@ -1,0 +1,86 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Exact Block Simulation Without Communication: Disproof of a Conjecture of Berg, Shayevitz, Kim, and Wang",
+  "description": "Standalone Lean 4.35 + Mathlib formalization refuting Conjecture 1 of Berg, Shayevitz, Kim, and Wang (arXiv:1906.06970v1) on distributed source simulation without communication. All 6 of 6 tracked interfaces in comparator.json are proved unconditionally (zero sorry in Solution.lean and the proof library while Challenge.lean intentionally holds 6 Palomar Comparator sorry placeholders, zero native_decide, zero external barriers, standard axioms only): the finite erasure source-target witness (pUV0, pXY0) satisfies C_GK(U;V) = 0, admits no scalar Markov chain X - U - V - Y, and admits exact zero-divergence block simulation at every block length n >= 2 via explicit partitions at n = 2 and n = 3 plus block concatenation, refuting Conjecture 1 at arbitrary universes while verifying the converse analog simulation direction. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1906-06970-exact-block-simulation",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "information theory",
+    "distributed source simulation",
+    "Gacs-Korner common information",
+    "erasure channel",
+    "counterexample"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1906-06970-exact-block-simulation",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1906.06970",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1505.00769",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1607.04322",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1701.01485",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1208.4415",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2211.01788",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1709.02168",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1109/ITW44776.2019.8989131",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/ITW62417.2025.11240511",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/TIT.1975.1055346",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/0128010",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

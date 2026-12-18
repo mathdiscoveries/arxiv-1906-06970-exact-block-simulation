@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Exact Block Simulation Without Communication: Disproof of a Conjecture of Berg, Shayevitz, Kim, and Wang"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization refuting Conjecture 1 of Berg, Shayevitz, Kim, and Wang (arXiv:1906.06970v1) on distributed source simulation without communication, proving all 6 of 6 compared theorems unconditionally (zero sorry in the proved solution and library, zero native_decide, standard axioms only). For the source U ~ (1/8, 3/8, 4/8) observed through an erasure channel of probability 1/100000 and target X ~ (1/4, 3/4) observed through an erasure channel of probability 1/16, we prove C_GK(U;V) = 0 (witness_zero_gk), no scalar Markov chain X - U - V - Y realizes the target (witness_not_markovRealizable), exact zero-divergence block simulation holds at every block length n >= 2 via explicit partitions at n = 2 and n = 3 plus block concatenation (witness_exactSimulable, witness_simulable), yielding a universe-polymorphic refutation (not_conjecture_1), together with the converse analog simulation direction (markovRealizable_imp_simulable). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1906-06970-exact-block-simulation"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["cs.IT"]
+  msc2020: ["94A17", "94A15"]
+
+sources:
+  - title: "Exact Block Simulation Without Communication: Disproof of a Conjecture of Berg, Shayevitz, Kim, and Wang"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1906-06970-exact-block-simulation"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-1906-06970-exact-block-simulation"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding. All 6 compared theorems (6 of 6 claims, zero external barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Distributed Source Simulation With No Communication"
+    authors:
+      - "Tomer Berg"
+      - "Ofer Shayevitz"
+      - "Young-Han Kim"
+      - "Lele Wang"
+    id: "arxiv:1906.06970"
+    type: paper
+    location: "https://arxiv.org/abs/1906.06970"
+    relationship: background
+    note: "arXiv:1906.06970v1 (17 June 2019), read in full text. Section 1 defines distributed source simulation (eq. (1)), Gacs-Korner common information (eq. (2)), Proposition 2 (analog solution), and states Conjecture 1 (p. 4), which this formalization refutes. Later published in IEEE Trans. Inf. Theory 67 (2021), no. 2, 886-901 (doi:10.1109/TIT.2020.3034469; Crossref metadata verified, paywalled journal full text not consulted)."
+  - title: "On Non-Interactive Simulation of Joint Distributions"
+    authors:
+      - "Sudeep Kamath"
+      - "Venkat Anantharam"
+    id: "arxiv:1505.00769"
+    type: paper
+    location: "https://arxiv.org/abs/1505.00769"
+    relationship: background
+    note: "arXiv:1505.00769v2 (IEEE Trans. Inf. Theory 62 (2016), no. 6, 3419-3435), Section I read directly; formulates non-interactive simulation capacity, reviews Gacs-Korner and Wyner common information, and derives hypercontractivity impossibility bounds."
+  - title: "Decidability of Non-Interactive Simulation of Joint Distributions"
+    authors:
+      - "Badih Ghazi"
+      - "Pritish Kamath"
+      - "Madhu Sudan"
+    id: "arxiv:1607.04322"
+    type: paper
+    location: "https://arxiv.org/abs/1607.04322"
+    relationship: background
+    note: "arXiv:1607.04322v1 (2016), Section 1 read directly; proves decidability of one-pair non-interactive simulation for binary targets."
+  - title: "Non interactive simulation of correlated distributions is decidable"
+    authors:
+      - "Anindya De"
+      - "Elchanan Mossel"
+      - "Joe Neeman"
+    id: "arxiv:1701.01485"
+    type: paper
+    location: "https://arxiv.org/abs/1701.01485"
+    relationship: background
+    note: "arXiv:1701.01485v2 (SODA 2018), Section 1 read directly; extends decidability of one-pair non-interactive simulation to arbitrary finite target alphabets."
+  - title: "Distributed Channel Synthesis"
+    authors:
+      - "Paul Cuff"
+    id: "arxiv:1208.4415"
+    type: paper
+    location: "https://arxiv.org/abs/1208.4415"
+    relationship: background
+    note: "arXiv:1208.4415v3 (IEEE Trans. Inf. Theory 59 (2013), no. 11, 7071-7096), Section I read directly; characterizes strong coordination and soft covering for distributed channel synthesis."
+  - title: "Common Information, Noise Stability, and Their Extensions"
+    authors:
+      - "Lei Yu"
+      - "Vincent Y. F. Tan"
+    id: "arxiv:2211.01788"
+    type: paper
+    location: "https://arxiv.org/abs/2211.01788"
+    relationship: background
+    note: "arXiv:2211.01788v1 (Found. Trends Commun. Inf. Theory 19 (2022), no. 2, 107-389), read directly; monograph surveying Wyner, Gacs-Korner-Witsenhausen, and exact common information."
+  - title: "Wyner's Common Information under Renyi Divergence Measures"
+    authors:
+      - "Lei Yu"
+      - "Vincent Y. F. Tan"
+    id: "arxiv:1709.02168"
+    type: paper
+    location: "https://arxiv.org/abs/1709.02168"
+    relationship: background
+    note: "arXiv:1709.02168v3 (2017/2019), abstract reviewed directly; studies generalized Wyner common information (distributed source simulation with common input) under Renyi divergences."
+  - title: "Some Results on Distributed Source Simulation with no Communication"
+    authors:
+      - "Tomer Berg"
+      - "Ofer Shayevitz"
+      - "Young-Han Kim"
+      - "Lele Wang"
+    id: "doi:10.1109/ITW44776.2019.8989131"
+    type: paper
+    location: "https://doi.org/10.1109/ITW44776.2019.8989131"
+    relationship: background
+    note: "2019 IEEE Information Theory Workshop (ITW), Aug. 2019, pp. 1-5; earlier conference version by the same authors (Crossref metadata verified; paywalled full text not consulted)."
+  - title: "Empirical Coordination of Quantum Correlations"
+    authors:
+      - "Husein Natur"
+      - "Uzi Pereg"
+    id: "doi:10.1109/ITW62417.2025.11240511"
+    type: paper
+    location: "https://doi.org/10.1109/ITW62417.2025.11240511"
+    relationship: background
+    note: "2025 IEEE Information Theory Workshop (ITW), Sept. 2025; external paper citing Berg et al., studying quantum empirical coordination rather than classical zero-communication source simulation (Crossref metadata verified; paywalled full text not consulted)."
+  - title: "The common information of two dependent random variables"
+    authors:
+      - "Aaron D. Wyner"
+    id: "doi:10.1109/TIT.1975.1055346"
+    type: paper
+    location: "https://doi.org/10.1109/TIT.1975.1055346"
+    relationship: background
+    note: "IEEE Trans. Inf. Theory 21 (1975), no. 2, 163-179; classical introduction of Wyner common information (Crossref metadata verified; paywalled full text not consulted)."
+  - title: "On sequences of pairs of dependent random variables"
+    authors:
+      - "Hans S. Witsenhausen"
+    id: "doi:10.1137/0128010"
+    type: paper
+    location: "https://doi.org/10.1137/0128010"
+    relationship: background
+    note: "SIAM J. Appl. Math. 28 (1975), no. 1, 100-113; classical study of sequences of correlated random variables, non-interactive simulation, and maximal correlation (Crossref metadata verified; paywalled full text not consulted)."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35 + Mathlib formalization refuting Conjecture 1 of Berg, Shayevitz, Kim, and Wang (arXiv:1906.06970v1) via an explicit finite erasure counterexample (pUV0, pXY0), proving all 6 of 6 tracked interfaces in comparator.json (0 external barriers; 46 Sanity.lean declarations consisting of 3 hypothesis-satisfiability witnesses, 23 affirmative checks including 2 closed instantiability applications and label-alphabet invariance of gkCommonInfo, and 20 negative mutant tests; DistributedSourceSimulation/Verify.lean checks axioms on all 52 explicitly listed declarations: the 6 compared theorems and 46 Sanity.lean declarations; Solution.lean and the proof library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 6 intentional Palomar Comparator sorry placeholders)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and DistributedSourceSimulation/Verify.lean axiom checks on Solution.lean and the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local workstation"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+    - method: agent
+      models: []
+      framework: "AI systems (statement-fidelity audit)"
+      tool_setup: "Automated Lean-to-English back-translation and statement-fidelity and domain-modeling assessment recorded in DistributedSourceSimulation/fidelity.json; raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local workstation"
+      prompting_notes: "Statement-fidelity back-translation and domain-modeling checks documented in the pinned repository records (DistributedSourceSimulation/fidelity.json). No human mathematician has yet refereed the proof."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled counterexample discovery, Lean 4 formalization, and automated statement-fidelity checking documented in DistributedSourceSimulation/fidelity.json, while the Lean 4.35.0 kernel (via lake build and DistributedSourceSimulation/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. All 6 of 6 compared theorems are proved unconditionally in pure-kernel Lean 4.35 with zero external barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "An automated statement-fidelity assessment examined all 6 compared formal theorem statements, all 19 project-local specification definitions in Spec.lean and Challenge.lean (including domain-modeling checks against arXiv:1906.06970v1), and the Sanity.lean declarations (label-alphabet invariance, hypothesis-satisfiability and instantiability witnesses, affirmative tests, and negative tests), mapping and comparing the formal statements against the companion informal mathematical statements as documented in DistributedSourceSimulation/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and DistributedSourceSimulation/Verify.lean covering all 52 explicitly listed declarations) verifies zero sorry in Solution.lean and the proof library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "DistributedSourceSimulation"
+  theorems:
+    - name: "witness_zero_gk"
+      informal: "Both pUV0 and pXY0 are valid probability mass functions, and the witness source pUV0 has zero Gacs-Korner common information (C_GK(U;V) = 0)."
+    - name: "witness_not_markovRealizable"
+      informal: "No scalar Markov chain X - U - V - Y realizes pXY0 from pUV0."
+    - name: "witness_exactSimulable"
+      informal: "For every integer block length n >= 2, the target product law pXY0^{otimes n} is exactly simulable (zero KL divergence) from pUV0^{otimes n} without communication."
+    - name: "witness_simulable"
+      informal: "The target distribution pXY0 is simulable from pUV0 in unnormalized KL divergence."
+    - name: "not_conjecture_1"
+      informal: "Conjecture 1 of Berg, Shayevitz, Kim, and Wang (arXiv:1906.06970v1) is false at arbitrary universes."
+    - name: "markovRealizable_imp_simulable"
+      informal: "Every scalar Markov-realizable pair of finite real-valued tables (pUV, pXY) is simulable via product memoryless channels under the formal support-and-log-ratio criterion (specializing on finite PMFs to Proposition 2 of arXiv:1906.06970v1), confirming that Conjecture 1 fails strictly in the forward implication."

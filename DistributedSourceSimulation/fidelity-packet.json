@@ -1,0 +1,239 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.AgreesAS",
+      "type": "{U : Type u_1} →\n  {V : Type u_2} → {K : Type u_3} → [Fintype U] → [Fintype V] → [DecidableEq K] → (U × V → ℝ) → (U → K) → (V → K) → Prop",
+      "value": "fun {U : Type u_1} {V : Type u_2} {K : Type u_3} [Fintype U] [Fintype V] [DecidableEq K] (pUV : U × V → ℝ) (f : U → K)\n    (g : V → K) =>\n  (∑ uv : U × V, if f uv.1 = g uv.2 then pUV uv else 0) = 1"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.ExactSimulable",
+      "type": "{U : Type u_1} →\n  {V : Type u_2} →\n    {X : Type u_3} →\n      {Y : Type u_4} → [Fintype U] → [Fintype V] → [Fintype X] → [Fintype Y] → (U × V → ℝ) → (X × Y → ℝ) → ℕ → Prop",
+      "value": "fun {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [Fintype U] [Fintype V] [Fintype X] [Fintype Y]\n    (pUV : U × V → ℝ) (pXY : X × Y → ℝ) (n : ℕ) =>\n  ∃ (kX : (Fin n → U) → (Fin n → X) → ℝ) (kY : (Fin n → V) → (Fin n → Y) → ℝ),\n    DistributedSourceSimulation.IsKernel kX ∧\n      DistributedSourceSimulation.IsKernel kY ∧\n        DistributedSourceSimulation.inducedDist pUV n kX kY = DistributedSourceSimulation.iidPair pXY n"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.IsKernel",
+      "type": "{α : Type u_1} → {β : Type u_2} → [Fintype β] → (α → β → ℝ) → Prop",
+      "value": "fun {α : Type u_1} {β : Type u_2} [Fintype β] (k : α → β → ℝ) => ∀ (a : α), DistributedSourceSimulation.IsPMF (k a)"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.IsPMF",
+      "type": "{α : Type u_1} → [Fintype α] → (α → ℝ) → Prop",
+      "value": "fun {α : Type u_1} [Fintype α] (p : α → ℝ) => (∀ (a : α), 0 ≤ p a) ∧ ∑ a : α, p a = 1"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.KLLe",
+      "type": "{α : Type u_1} → [Fintype α] → (α → ℝ) → (α → ℝ) → ℝ → Prop",
+      "value": "fun {α : Type u_1} [Fintype α] (P Q : α → ℝ) (ε : ℝ) =>\n  (∀ (a : α), Q a = 0 → P a = 0) ∧ ∑ a : α, P a * Real.log (P a / Q a) ≤ ε"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.MarkovRealizable",
+      "type": "{U : Type u_1} →\n  {V : Type u_2} →\n    {X : Type u_3} →\n      {Y : Type u_4} → [Fintype U] → [Fintype V] → [Fintype X] → [Fintype Y] → (U × V → ℝ) → (X × Y → ℝ) → Prop",
+      "value": "fun {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [Fintype U] [Fintype V] [Fintype X] [Fintype Y]\n    (pUV : U × V → ℝ) (pXY : X × Y → ℝ) =>\n  ∃ (cX : U → X → ℝ) (cY : V → Y → ℝ),\n    DistributedSourceSimulation.IsKernel cX ∧\n      DistributedSourceSimulation.IsKernel cY ∧\n        ∀ (x : X) (y : Y), pXY (x, y) = ∑ u : U, ∑ v : V, pUV (u, v) * cX u x * cY v y"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.NEpsSimulable",
+      "type": "{U : Type u_1} →\n  {V : Type u_2} →\n    {X : Type u_3} →\n      {Y : Type u_4} → [Fintype U] → [Fintype V] → [Fintype X] → [Fintype Y] → (U × V → ℝ) → (X × Y → ℝ) → ℕ → ℝ → Prop",
+      "value": "fun {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [Fintype U] [Fintype V] [Fintype X] [Fintype Y]\n    (pUV : U × V → ℝ) (pXY : X × Y → ℝ) (n : ℕ) (ε : ℝ) =>\n  ∃ (kX : (Fin n → U) → (Fin n → X) → ℝ) (kY : (Fin n → V) → (Fin n → Y) → ℝ),\n    DistributedSourceSimulation.IsKernel kX ∧\n      DistributedSourceSimulation.IsKernel kY ∧\n        DistributedSourceSimulation.KLLe (DistributedSourceSimulation.inducedDist pUV n kX kY)\n          (DistributedSourceSimulation.iidPair pXY n) ε"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.Simulable",
+      "type": "{U : Type u_1} →\n  {V : Type u_2} →\n    {X : Type u_3} →\n      {Y : Type u_4} → [Fintype U] → [Fintype V] → [Fintype X] → [Fintype Y] → (U × V → ℝ) → (X × Y → ℝ) → Prop",
+      "value": "fun {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [Fintype U] [Fintype V] [Fintype X] [Fintype Y]\n    (pUV : U × V → ℝ) (pXY : X × Y → ℝ) =>\n  ∀ ε > 0, ∃ (N : ℕ), ∀ n ≥ N, DistributedSourceSimulation.NEpsSimulable pUV pXY n ε"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.chU0",
+      "type": "Fin 3 → Option (Fin 3) → ℝ",
+      "value": "fun (u : Fin 3) (x : Option (Fin 3)) =>\n  match x with\n  | none => DistributedSourceSimulation.eps0\n  | some u' => if u = u' then 1 - DistributedSourceSimulation.eps0 else 0"
+    },
+    {
+      "equations": [
+        {
+          "name": "DistributedSourceSimulation.chX0.eq_1",
+          "statement": "∀ (x : Bool), DistributedSourceSimulation.chX0 x none = 1 / 16"
+        },
+        {
+          "name": "DistributedSourceSimulation.chX0.eq_2",
+          "statement": "∀ (x x' : Bool), DistributedSourceSimulation.chX0 x (some x') = if x = x' then 15 / 16 else 0"
+        }
+      ],
+      "kind": "def",
+      "name": "DistributedSourceSimulation.chX0",
+      "type": "Bool → Option Bool → ℝ",
+      "value": "fun (x : Bool) (x_1 : Option Bool) =>\n  match x_1 with\n  | none => 1 / 16\n  | some x' => if x = x' then 15 / 16 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.entropyOf",
+      "type": "{U : Type u_1} →\n  {V : Type u_2} →\n    {K : Type u_3} → [Fintype U] → [Fintype V] → [Fintype K] → [DecidableEq K] → (U × V → ℝ) → (U → K) → ℝ",
+      "value": "fun {U : Type u_1} {V : Type u_2} {K : Type u_3} [Fintype U] [Fintype V] [Fintype K] [DecidableEq K] (pUV : U × V → ℝ)\n    (f : U → K) =>\n  ∑ k : K, (∑ uv : U × V, if f uv.1 = k then pUV uv else 0).negMulLog"
+    },
+    {
+      "equations": [
+        {
+          "name": "DistributedSourceSimulation.eps0.eq_1",
+          "statement": "DistributedSourceSimulation.eps0 = 1 / 100000"
+        }
+      ],
+      "kind": "def",
+      "name": "DistributedSourceSimulation.eps0",
+      "type": "ℝ",
+      "value": "1 / 100000"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.gkCommonInfo",
+      "type": "{U : Type u_1} → {V : Type u_2} → [Fintype U] → [Fintype V] → [DecidableEq U] → (U × V → ℝ) → ℝ",
+      "value": "fun {U : Type u_1} {V : Type u_2} [Fintype U] [Fintype V] [DecidableEq U] (pUV : U × V → ℝ) =>\n  sSup\n    {h : ℝ |\n      ∃ (f : U → U) (g : V → U),\n        DistributedSourceSimulation.AgreesAS pUV f g ∧ h = DistributedSourceSimulation.entropyOf pUV f}"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.iidPair",
+      "type": "{X : Type u_1} → {Y : Type u_2} → (X × Y → ℝ) → (n : ℕ) → (Fin n → X) × (Fin n → Y) → ℝ",
+      "value": "fun {X : Type u_1} {Y : Type u_2} (pXY : X × Y → ℝ) (n : ℕ) (xy : (Fin n → X) × (Fin n → Y)) =>\n  ∏ i : Fin n, pXY (xy.1 i, xy.2 i)"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.inducedDist",
+      "type": "{U : Type u_1} →\n  {V : Type u_2} →\n    {X : Type u_3} →\n      {Y : Type u_4} →\n        [Fintype U] →\n          [Fintype V] →\n            (U × V → ℝ) →\n              (n : ℕ) →\n                ((Fin n → U) → (Fin n → X) → ℝ) → ((Fin n → V) → (Fin n → Y) → ℝ) → (Fin n → X) × (Fin n → Y) → ℝ",
+      "value": "fun {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [Fintype U] [Fintype V] (pUV : U × V → ℝ) (n : ℕ)\n    (kX : (Fin n → U) → (Fin n → X) → ℝ) (kY : (Fin n → V) → (Fin n → Y) → ℝ) (xy : (Fin n → X) × (Fin n → Y)) =>\n  ∑ uv : (Fin n → U) × (Fin n → V), (∏ i : Fin n, pUV (uv.1 i, uv.2 i)) * kX uv.1 xy.1 * kY uv.2 xy.2"
+    },
+    {
+      "equations": [
+        {
+          "name": "DistributedSourceSimulation.pU0.eq_1",
+          "statement": "DistributedSourceSimulation.pU0 0 = 1 / 8"
+        },
+        {
+          "name": "DistributedSourceSimulation.pU0.eq_2",
+          "statement": "DistributedSourceSimulation.pU0 1 = 3 / 8"
+        },
+        {
+          "name": "DistributedSourceSimulation.pU0.eq_3",
+          "statement": "DistributedSourceSimulation.pU0 2 = 4 / 8"
+        }
+      ],
+      "kind": "def",
+      "name": "DistributedSourceSimulation.pU0",
+      "type": "Fin 3 → ℝ",
+      "value": "fun (x : Fin 3) =>\n  match x with\n  | 0 => 1 / 8\n  | 1 => 3 / 8\n  | 2 => 4 / 8"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.pUV0",
+      "type": "Fin 3 × Option (Fin 3) → ℝ",
+      "value": "fun (uv : Fin 3 × Option (Fin 3)) => DistributedSourceSimulation.pU0 uv.1 * DistributedSourceSimulation.chU0 uv.1 uv.2"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.pX0",
+      "type": "Bool → ℝ",
+      "value": "fun (x : Bool) =>\n  match x with\n  | false => 1 / 4\n  | true => 3 / 4"
+    },
+    {
+      "kind": "def",
+      "name": "DistributedSourceSimulation.pXY0",
+      "type": "Bool × Option Bool → ℝ",
+      "value": "fun (xy : Bool × Option Bool) => DistributedSourceSimulation.pX0 xy.1 * DistributedSourceSimulation.chX0 xy.1 xy.2"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "DistributedSourceSimulation.KLLe",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DistributedSourceSimulation.KLLe",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DistributedSourceSimulation.chX0",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DistributedSourceSimulation.eps0",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DistributedSourceSimulation.gkCommonInfo",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DistributedSourceSimulation.pU0",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DistributedSourceSimulation.pX0",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "DistributedSourceSimulation.markovRealizable_imp_simulable",
+      "statement": "∀ {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [inst : Fintype U] [inst_1 : Fintype V] [inst_2 : Fintype X] [inst_3 : Fintype Y] (pUV : U × V → ℝ) (pXY : X × Y → ℝ), DistributedSourceSimulation.MarkovRealizable pUV pXY → DistributedSourceSimulation.Simulable pUV pXY",
+      "statement_sha256": "db8afb258f5d2d4df9dd082ca29e0008a17f28250c9f5f7522dbdb8432fa6443"
+    },
+    {
+      "name": "DistributedSourceSimulation.not_conjecture_1",
+      "statement": "¬∀ {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [inst : Fintype U] [inst_1 : Fintype V] [inst_2 : Fintype X] [inst_3 : Fintype Y] [inst_4 : DecidableEq U] (pUV : U × V → ℝ) (pXY : X × Y → ℝ), DistributedSourceSimulation.IsPMF pUV → DistributedSourceSimulation.IsPMF pXY → DistributedSourceSimulation.gkCommonInfo pUV = 0 → (DistributedSourceSimulation.Simulable pUV pXY ↔ DistributedSourceSimulation.MarkovRealizable pUV pXY)",
+      "statement_sha256": "4e42487bff729ebd9856ffbd0d704eb026bcfaf718b366d6a5e6c542dd34433e"
+    },
+    {
+      "name": "DistributedSourceSimulation.witness_exactSimulable",
+      "statement": "∀ (n : ℕ), 2 ≤ n → DistributedSourceSimulation.ExactSimulable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0 n",
+      "statement_sha256": "4046407f09d39fffa64d4f7662994ff02c8ddbb38c1b88f8589b31a9c79ec653"
+    },
+    {
+      "name": "DistributedSourceSimulation.witness_not_markovRealizable",
+      "statement": "¬DistributedSourceSimulation.MarkovRealizable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0",
+      "statement_sha256": "d6951b3f524ac8ea25ae01d3d18b92f7865e5e12f71c666d56fc10269868497c"
+    },
+    {
+      "name": "DistributedSourceSimulation.witness_simulable",
+      "statement": "DistributedSourceSimulation.Simulable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0",
+      "statement_sha256": "75c1bd72a72f7adfd4c50d3a282c8623c09043801c1b0e8e8d6974ba62471c44"
+    },
+    {
+      "name": "DistributedSourceSimulation.witness_zero_gk",
+      "statement": "DistributedSourceSimulation.IsPMF DistributedSourceSimulation.pUV0 ∧ DistributedSourceSimulation.IsPMF DistributedSourceSimulation.pXY0 ∧ DistributedSourceSimulation.gkCommonInfo DistributedSourceSimulation.pUV0 = 0",
+      "statement_sha256": "4216a271baed24f27356bcd476ea255d25228c98cf0ee90a203f1f1c5be25665"
+    }
+  ]
+}

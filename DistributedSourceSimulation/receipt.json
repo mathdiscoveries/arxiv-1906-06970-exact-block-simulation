@@ -1,0 +1,1500 @@
+{
+  "status": "PASS",
+  "verify_file": "DistributedSourceSimulation/Verify.lean",
+  "print_axioms_statements": 52,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 47,
+      "kind": "division_operator",
+      "declaration": "DistributedSourceSimulation.KLLe",
+      "snippet": "(∀ a, Q a = 0 → P a = 0) ∧ ∑ a, P a * Real.log (P a / Q a) ≤ ε",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 47,
+      "kind": "junk_value_api",
+      "declaration": "DistributedSourceSimulation.KLLe",
+      "api": "Real.log",
+      "snippet": "(∀ a, Q a = 0 → P a = 0) ∧ ∑ a, P a * Real.log (P a / Q a) ≤ ε",
+      "details": [
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 138,
+      "kind": "nat_truncating_sub",
+      "declaration": "DistributedSourceSimulation.chU0",
+      "snippet": "| some u' => if u = u' then 1 - eps0 else 0",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 142,
+      "kind": "division_operator",
+      "declaration": "DistributedSourceSimulation.chX0",
+      "snippet": "| none => 1 / 16",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 122,
+      "kind": "division_operator",
+      "declaration": "DistributedSourceSimulation.eps0",
+      "snippet": "noncomputable def eps0 : ℝ := 1 / 100000",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 118,
+      "kind": "junk_value_api",
+      "declaration": "DistributedSourceSimulation.gkCommonInfo",
+      "api": "sSup",
+      "snippet": "sSup {h : ℝ | ∃ (f : U → U) (g : V → U),",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 126,
+      "kind": "division_operator",
+      "declaration": "DistributedSourceSimulation.pU0",
+      "snippet": "| 0 => 1 / 8",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 132,
+      "kind": "division_operator",
+      "declaration": "DistributedSourceSimulation.pX0",
+      "snippet": "| false => 1 / 4",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 6,
+    "exact_lean_claims": 6,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 6,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "DistributedSourceSimulation",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "DistributedSourceSimulation/Sanity.lean",
+  "source_files": 6,
+  "sources_sha256": "7a2443122503c93c9a2f134c0622acd1001a416998b3750d81d58ea118e852c7",
+  "per_file_sha256": {
+    "DistributedSourceSimulation.lean": "78f5c6a1cca14a61171cdad7ca7e9ae9b8f8743713caf1f98f5aaa951ff4e657",
+    "DistributedSourceSimulation/Basic.lean": "34105417ee561c10c22bf471aeab8ebbfac54fb975b5044b7d8cb6762a5cd475",
+    "DistributedSourceSimulation/Disproof.lean": "bc4ae28e4f7de70202a1f69541f02720cc125a9969de711089d826208436fb38",
+    "DistributedSourceSimulation/Sanity.lean": "4d0ffba9303cc888bd25c6dddfb2c4a13384419d573aeec0308d27bec9adf090",
+    "DistributedSourceSimulation/Spec.lean": "d24c227b60d452726a26ff10a2cce2f3160e4a635779630ab13310e055264ac4",
+    "DistributedSourceSimulation/Verify.lean": "f1405cdf019bc1c2199ac08c2dc5927e65a29e10fc94d694218e7595017b1641"
+  },
+  "inputs_sha256": {
+    "DistributedSourceSimulation/Verify.lean": "f1405cdf019bc1c2199ac08c2dc5927e65a29e10fc94d694218e7595017b1641",
+    "DistributedSourceSimulation.lean": "78f5c6a1cca14a61171cdad7ca7e9ae9b8f8743713caf1f98f5aaa951ff4e657",
+    "DistributedSourceSimulation/Basic.lean": "34105417ee561c10c22bf471aeab8ebbfac54fb975b5044b7d8cb6762a5cd475",
+    "DistributedSourceSimulation/Disproof.lean": "bc4ae28e4f7de70202a1f69541f02720cc125a9969de711089d826208436fb38",
+    "DistributedSourceSimulation/Sanity.lean": "4d0ffba9303cc888bd25c6dddfb2c4a13384419d573aeec0308d27bec9adf090",
+    "DistributedSourceSimulation/Spec.lean": "d24c227b60d452726a26ff10a2cce2f3160e4a635779630ab13310e055264ac4",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "e1b8e92d3deb39934ff979ca4d92aa46382d9419297314bebb549863a70525e2"
+  },
+  "per_file_code_signatures": {
+    "DistributedSourceSimulation.lean": {
+      "code_sha256": "1bdde87636c2e4350e9903df8b7090d9b0fbd433b28a13475c1f558b16e1c6ec",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DistributedSourceSimulation/Basic.lean": {
+      "code_sha256": "95423190b01f2cc4cc5ab3c3c265a478298b4e1029245ca2baf8115a43dc3a44",
+      "code_lines": 31,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DistributedSourceSimulation/Disproof.lean": {
+      "code_sha256": "6783bb31b30f351ec4228f84b8079fd2442c102dfa6b33e9b414a253efb2ac74",
+      "code_lines": 815,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DistributedSourceSimulation/Sanity.lean": {
+      "code_sha256": "ebc798fcce12b6f971d9a4b4cf08c5e57a6ddc0fec16b6c3acae3dc3222bfe43",
+      "code_lines": 379,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "mod_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DistributedSourceSimulation/Spec.lean": {
+      "code_sha256": "05e06d09b531166c09427cdd97704b93a4837a2cb004969ec340eee379d7d258",
+      "code_lines": 73,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DistributedSourceSimulation/Verify.lean": {
+      "code_sha256": "84856a36a33783c7221bdfc008e399cd141e689027cd216d85fa819f2c812cc1",
+      "code_lines": 55,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "e1b8e92d3deb39934ff979ca4d92aa46382d9419297314bebb549863a70525e2",
+    "lakefile.toml": "d53154490393f99b7fd8c7fa0a23e6adb1add57506600b08f85a6096fbed9938"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "DistributedSourceSimulation.sanity_identity_markov",
+      "DistributedSourceSimulation.not_isKernel_zero",
+      "DistributedSourceSimulation.nEpsSimulable_diagBool",
+      "DistributedSourceSimulation.pX0_values_check",
+      "DistributedSourceSimulation.chX0_mismatch_ne_one",
+      "DistributedSourceSimulation.isPMF_witness_pXY0",
+      "DistributedSourceSimulation.pXY0_mismatch_ne_one",
+      "DistributedSourceSimulation.iidPair_one_diagBool",
+      "DistributedSourceSimulation.pXY0_none_check",
+      "DistributedSourceSimulation.agreesAS_id_diagBool",
+      "DistributedSourceSimulation.klLe_self_zero",
+      "DistributedSourceSimulation.inducedDist_identity_one",
+      "DistributedSourceSimulation.chU0_none_check",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable_witness",
+      "DistributedSourceSimulation.not_klLe_violated_support",
+      "DistributedSourceSimulation.inducedDist_const_ne_diagBool",
+      "DistributedSourceSimulation.witness_exactSimulable_nonvacuous",
+      "DistributedSourceSimulation.chX0_none_check",
+      "DistributedSourceSimulation.eps0_ne_zero",
+      "DistributedSourceSimulation.simulable_diagBool_self",
+      "DistributedSourceSimulation.entropyOf_id_diagBool_ne_zero",
+      "DistributedSourceSimulation.isPMF_witness_pUV0",
+      "DistributedSourceSimulation.pU0_zero_ne_quarter",
+      "DistributedSourceSimulation.pUV0_mismatch_ne_one",
+      "DistributedSourceSimulation.isKernel_identity_bool",
+      "DistributedSourceSimulation.not_simulable_unit_diagBool",
+      "DistributedSourceSimulation.not_isPMF_zero",
+      "DistributedSourceSimulation.gkCommonInfo_diagBool_ne_zero",
+      "DistributedSourceSimulation.entropyOf_le_gkCommonInfo",
+      "DistributedSourceSimulation.pX0_false_ne_half",
+      "DistributedSourceSimulation.not_agreesAS_swap_diagBool",
+      "DistributedSourceSimulation.entropyOf_id_diagBool",
+      "DistributedSourceSimulation.pU0_values_check",
+      "DistributedSourceSimulation.witness_simulable_nonvacuous",
+      "DistributedSourceSimulation.chU0_mismatch_ne_one",
+      "DistributedSourceSimulation.iidPair_mismatch_ne_one",
+      "DistributedSourceSimulation.exactSimulable_witness_two",
+      "DistributedSourceSimulation.pUV0_none_check",
+      "DistributedSourceSimulation.not_markovRealizable_unit_diagBool",
+      "DistributedSourceSimulation.witness_simulable_witness",
+      "DistributedSourceSimulation.eps0_pos_check",
+      "DistributedSourceSimulation.not_exactSimulable_unit_diagBool",
+      "DistributedSourceSimulation.gkCommonInfo_diagBool_pos",
+      "DistributedSourceSimulation.not_klLe_neg_eps",
+      "DistributedSourceSimulation.not_nEpsSimulable_unit_diagBool",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 23,
+    "negative_tests": 20,
+    "errors": []
+  },
+  "declarations_verified": 52,
+  "axioms_stdout_sha256": "538a02d13580d47ab9161a58ad39a87f8070a50f36a1d075e37cfc8a1234fcef",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "DistributedSourceSimulation.witness_exactSimulable_nonvacuous": "Exists fun n => Exists fun x => True",
+      "DistributedSourceSimulation.witness_zero_gk": "And (DistributedSourceSimulation.IsPMF DistributedSourceSimulation.pUV0)   (And (DistributedSourceSimulation.IsPMF DistributedSourceSimulation.pXY0)     (Eq (DistributedSourceSimulation.gkCommonInfo DistributedSourceSimulation.pUV0) 0))",
+      "DistributedSourceSimulation.witness_not_markovRealizable": "Not (DistributedSourceSimulation.MarkovRealizable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0)",
+      "DistributedSourceSimulation.witness_exactSimulable": "∀ (n : Nat),   instLENat.le 2 n →     DistributedSourceSimulation.ExactSimulable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0 n",
+      "DistributedSourceSimulation.witness_simulable": "DistributedSourceSimulation.Simulable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0",
+      "DistributedSourceSimulation.not_conjecture_1": "Not   (∀ {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [inst : Fintype U] [inst_1 : Fintype V]     [inst_2 : Fintype X] [inst_3 : Fintype Y] [inst_4 : DecidableEq U] (pUV : Prod U V → Real) (pXY : Prod X Y → Real),     DistributedSourceSimulation.IsPMF pUV →       DistributedSourceSimulation.IsPMF pXY →         Eq (DistributedSourceSimulation.gkCommonInfo pUV) 0 →           Iff (DistributedSourceSimulation.Simulable pUV pXY) (DistributedSourceSimulation.MarkovRealizable pUV pXY))",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable": "∀ {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [inst : Fintype U] [inst_1 : Fintype V]   [inst_2 : Fintype X] [inst_3 : Fintype Y] (pUV : Prod U V → Real) (pXY : Prod X Y → Real),   DistributedSourceSimulation.MarkovRealizable pUV pXY → DistributedSourceSimulation.Simulable pUV pXY",
+      "DistributedSourceSimulation.entropyOf_le_gkCommonInfo": "∀ {U : Type u_1} {V : Type u_2} {K : Type u_3} [inst : Fintype U] [inst_1 : Fintype V] [inst_2 : Fintype K]   [inst_3 : DecidableEq U] [inst_4 : DecidableEq K] (pUV : Prod U V → Real),   DistributedSourceSimulation.IsPMF pUV →     ∀ (f : U → K) (g : V → K),       DistributedSourceSimulation.AgreesAS pUV f g →         Real.instLE.le (DistributedSourceSimulation.entropyOf pUV f) (DistributedSourceSimulation.gkCommonInfo pUV)",
+      "DistributedSourceSimulation.witness_simulable_nonvacuous": "Exists fun ε => Exists fun x => True",
+      "DistributedSourceSimulation.sanity_identity_markov": "∀ {U : Type u_1} {V : Type u_2} [inst : Fintype U] [inst_1 : Fintype V] [DecidableEq U] [DecidableEq V]   (p : Prod U V → Real), DistributedSourceSimulation.MarkovRealizable p p",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable_nonvacuous": "Exists fun U =>   Exists fun V =>     Exists fun X =>       Exists fun Y =>         Exists fun x =>           Exists fun x_1 =>             Exists fun x_2 =>               Exists fun x_3 => Exists fun pUV => Exists fun pXY => Exists fun x => Exists fun ε => Exists fun x => True",
+      "DistributedSourceSimulation.isPMF_witness_pUV0": "DistributedSourceSimulation.IsPMF DistributedSourceSimulation.pUV0",
+      "DistributedSourceSimulation.isPMF_witness_pXY0": "DistributedSourceSimulation.IsPMF DistributedSourceSimulation.pXY0",
+      "DistributedSourceSimulation.isKernel_identity_bool": "DistributedSourceSimulation.IsKernel fun u x => ite (Eq u x) 1 0",
+      "DistributedSourceSimulation.klLe_self_zero": "DistributedSourceSimulation.KLLe DistributedSourceSimulation.diagBool DistributedSourceSimulation.diagBool 0",
+      "DistributedSourceSimulation.iidPair_one_diagBool": "Eq   (DistributedSourceSimulation.iidPair DistributedSourceSimulation.diagBool 1     { fst := fun x => Bool.false, snd := fun x => Bool.false })   (1 / 2)",
+      "DistributedSourceSimulation.inducedDist_identity_one": "Eq   (DistributedSourceSimulation.inducedDist DistributedSourceSimulation.diagBool 1 (fun u x => ite (Eq u x) 1 0)     (fun v y => ite (Eq v y) 1 0) { fst := fun x => Bool.false, snd := fun x => Bool.false })   (1 / 2)",
+      "DistributedSourceSimulation.nEpsSimulable_diagBool": "DistributedSourceSimulation.NEpsSimulable DistributedSourceSimulation.diagBool DistributedSourceSimulation.diagBool 1 0",
+      "DistributedSourceSimulation.simulable_diagBool_self": "DistributedSourceSimulation.Simulable DistributedSourceSimulation.diagBool DistributedSourceSimulation.diagBool",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable_witness": "Exists fun N =>   ∀ (n : Nat),     GE.ge n N →       DistributedSourceSimulation.NEpsSimulable DistributedSourceSimulation.diagBool         DistributedSourceSimulation.diagBool n 1",
+      "DistributedSourceSimulation.witness_simulable_witness": "Exists fun N =>   ∀ (n : Nat),     GE.ge n N →       DistributedSourceSimulation.NEpsSimulable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0 n 1",
+      "DistributedSourceSimulation.exactSimulable_witness_two": "DistributedSourceSimulation.ExactSimulable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0 2",
+      "DistributedSourceSimulation.agreesAS_id_diagBool": "DistributedSourceSimulation.AgreesAS DistributedSourceSimulation.diagBool id id",
+      "DistributedSourceSimulation.entropyOf_id_diagBool": "Eq (DistributedSourceSimulation.entropyOf DistributedSourceSimulation.diagBool id) (Real.log 2)",
+      "DistributedSourceSimulation.gkCommonInfo_diagBool_pos": "Real.instLT.lt 0 (DistributedSourceSimulation.gkCommonInfo DistributedSourceSimulation.diagBool)",
+      "DistributedSourceSimulation.eps0_pos_check": "Real.instLT.lt 0 DistributedSourceSimulation.eps0",
+      "DistributedSourceSimulation.pU0_values_check": "And (Eq (DistributedSourceSimulation.pU0 0) (1 / 8))   (And (Eq (DistributedSourceSimulation.pU0 1) (3 / 8)) (Eq (DistributedSourceSimulation.pU0 2) (4 / 8)))",
+      "DistributedSourceSimulation.pX0_values_check": "And (Eq (DistributedSourceSimulation.pX0 Bool.false) (1 / 4)) (Eq (DistributedSourceSimulation.pX0 Bool.true) (3 / 4))",
+      "DistributedSourceSimulation.chU0_none_check": "Eq (DistributedSourceSimulation.chU0 0 Option.none) DistributedSourceSimulation.eps0",
+      "DistributedSourceSimulation.chX0_none_check": "Eq (DistributedSourceSimulation.chX0 Bool.false Option.none) (1 / 16)",
+      "DistributedSourceSimulation.pUV0_none_check": "Eq (DistributedSourceSimulation.pUV0 { fst := 0, snd := Option.none }) (1 / 800000)",
+      "DistributedSourceSimulation.pXY0_none_check": "Eq (DistributedSourceSimulation.pXY0 { fst := Bool.false, snd := Option.none }) (1 / 64)",
+      "DistributedSourceSimulation.not_isPMF_zero": "Not (DistributedSourceSimulation.IsPMF fun x => 0)",
+      "DistributedSourceSimulation.not_isKernel_zero": "Not (DistributedSourceSimulation.IsKernel fun x x_1 => 0)",
+      "DistributedSourceSimulation.not_klLe_neg_eps": "Not (DistributedSourceSimulation.KLLe DistributedSourceSimulation.diagBool DistributedSourceSimulation.diagBool (-1))",
+      "DistributedSourceSimulation.not_klLe_violated_support": "Not (DistributedSourceSimulation.KLLe (fun x => 1 / 4) DistributedSourceSimulation.diagBool 10)",
+      "DistributedSourceSimulation.iidPair_mismatch_ne_one": "Ne   (DistributedSourceSimulation.iidPair DistributedSourceSimulation.diagBool 1     { fst := fun x => Bool.false, snd := fun x => Bool.true })   1",
+      "DistributedSourceSimulation.inducedDist_const_ne_diagBool": "Ne   (DistributedSourceSimulation.inducedDist DistributedSourceSimulation.pUnit 1     (fun x x_1 => ite (Eq x_1 fun x => Bool.false) 1 0) fun x y => ite (Eq y fun x => Bool.true) 1 0)   (DistributedSourceSimulation.iidPair DistributedSourceSimulation.diagBool 1)",
+      "DistributedSourceSimulation.not_nEpsSimulable_unit_diagBool": "Not   (DistributedSourceSimulation.NEpsSimulable DistributedSourceSimulation.pUnit DistributedSourceSimulation.diagBool 1     (1 / 2))",
+      "DistributedSourceSimulation.not_simulable_unit_diagBool": "Not (DistributedSourceSimulation.Simulable DistributedSourceSimulation.pUnit DistributedSourceSimulation.diagBool)",
+      "DistributedSourceSimulation.not_exactSimulable_unit_diagBool": "Not   (DistributedSourceSimulation.ExactSimulable DistributedSourceSimulation.pUnit DistributedSourceSimulation.diagBool 1)",
+      "DistributedSourceSimulation.not_markovRealizable_unit_diagBool": "Not   (DistributedSourceSimulation.MarkovRealizable DistributedSourceSimulation.pUnit DistributedSourceSimulation.diagBool)",
+      "DistributedSourceSimulation.not_agreesAS_swap_diagBool": "Not (DistributedSourceSimulation.AgreesAS DistributedSourceSimulation.diagBool id Bool.not)",
+      "DistributedSourceSimulation.entropyOf_id_diagBool_ne_zero": "Ne (DistributedSourceSimulation.entropyOf DistributedSourceSimulation.diagBool id) 0",
+      "DistributedSourceSimulation.gkCommonInfo_diagBool_ne_zero": "Ne (DistributedSourceSimulation.gkCommonInfo DistributedSourceSimulation.diagBool) 0",
+      "DistributedSourceSimulation.eps0_ne_zero": "Ne DistributedSourceSimulation.eps0 0",
+      "DistributedSourceSimulation.pU0_zero_ne_quarter": "Ne (DistributedSourceSimulation.pU0 0) (1 / 4)",
+      "DistributedSourceSimulation.pX0_false_ne_half": "Ne (DistributedSourceSimulation.pX0 Bool.false) (1 / 2)",
+      "DistributedSourceSimulation.chU0_mismatch_ne_one": "Ne (DistributedSourceSimulation.chU0 0 (Option.some 1)) 1",
+      "DistributedSourceSimulation.chX0_mismatch_ne_one": "Ne (DistributedSourceSimulation.chX0 Bool.false (Option.some Bool.true)) 1",
+      "DistributedSourceSimulation.pUV0_mismatch_ne_one": "Ne (DistributedSourceSimulation.pUV0 { fst := 0, snd := Option.some 1 }) 1",
+      "DistributedSourceSimulation.pXY0_mismatch_ne_one": "Ne (DistributedSourceSimulation.pXY0 { fst := Bool.false, snd := Option.some Bool.true }) 1"
+    },
+    "verify_axiom_queries_count": 52,
+    "trusted_definition_surface": [
+      "DistributedSourceSimulation.AgreesAS (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.ExactSimulable (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.IsKernel (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.IsPMF (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.KLLe (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.MarkovRealizable (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.NEpsSimulable (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.Simulable (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.chU0 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.chU0.match_1 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.chX0 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.chX0._proof_1 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.chX0._proof_2 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.chX0.match_1 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.diagBool (DistributedSourceSimulation.Sanity)",
+      "DistributedSourceSimulation.diagBool._proof_1 (DistributedSourceSimulation.Sanity)",
+      "DistributedSourceSimulation.entropyOf (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.eps0 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.eps0._proof_1 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.gkCommonInfo (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.iidPair (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.inducedDist (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.pU0 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.pU0._proof_1 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.pU0._proof_2 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.pU0._proof_3 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.pU0.match_1 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.pUV0 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.pUnit (DistributedSourceSimulation.Sanity)",
+      "DistributedSourceSimulation.pX0 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.pX0.match_1 (DistributedSourceSimulation.Spec)",
+      "DistributedSourceSimulation.pXY0 (DistributedSourceSimulation.Spec)"
+    ],
+    "custom_definition_count": 32,
+    "spec_comparator_checked": 29,
+    "spec_comparator_theorems_checked": 6,
+    "spec_comparator_definitions_checked": 23,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "DistributedSourceSimulation.witness_zero_gk": "DistributedSourceSimulation.IsPMF DistributedSourceSimulation.pUV0 ∧ DistributedSourceSimulation.IsPMF DistributedSourceSimulation.pXY0 ∧ DistributedSourceSimulation.gkCommonInfo DistributedSourceSimulation.pUV0 = 0",
+      "DistributedSourceSimulation.witness_not_markovRealizable": "¬DistributedSourceSimulation.MarkovRealizable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0",
+      "DistributedSourceSimulation.witness_exactSimulable": "∀ (n : ℕ), 2 ≤ n → DistributedSourceSimulation.ExactSimulable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0 n",
+      "DistributedSourceSimulation.witness_simulable": "DistributedSourceSimulation.Simulable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0",
+      "DistributedSourceSimulation.not_conjecture_1": "¬∀ {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [inst : Fintype U] [inst_1 : Fintype V] [inst_2 : Fintype X] [inst_3 : Fintype Y] [inst_4 : DecidableEq U] (pUV : U × V → ℝ) (pXY : X × Y → ℝ), DistributedSourceSimulation.IsPMF pUV → DistributedSourceSimulation.IsPMF pXY → DistributedSourceSimulation.gkCommonInfo pUV = 0 → (DistributedSourceSimulation.Simulable pUV pXY ↔ DistributedSourceSimulation.MarkovRealizable pUV pXY)",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable": "∀ {U : Type u_1} {V : Type u_2} {X : Type u_3} {Y : Type u_4} [inst : Fintype U] [inst_1 : Fintype V] [inst_2 : Fintype X] [inst_3 : Fintype Y] (pUV : U × V → ℝ) (pXY : X × Y → ℝ), DistributedSourceSimulation.MarkovRealizable pUV pXY → DistributedSourceSimulation.Simulable pUV pXY"
+    },
+    "statement_sha256": {
+      "DistributedSourceSimulation.witness_zero_gk": "4216a271baed24f27356bcd476ea255d25228c98cf0ee90a203f1f1c5be25665",
+      "DistributedSourceSimulation.witness_not_markovRealizable": "d6951b3f524ac8ea25ae01d3d18b92f7865e5e12f71c666d56fc10269868497c",
+      "DistributedSourceSimulation.witness_exactSimulable": "4046407f09d39fffa64d4f7662994ff02c8ddbb38c1b88f8589b31a9c79ec653",
+      "DistributedSourceSimulation.witness_simulable": "75c1bd72a72f7adfd4c50d3a282c8623c09043801c1b0e8e8d6974ba62471c44",
+      "DistributedSourceSimulation.not_conjecture_1": "4e42487bff729ebd9856ffbd0d704eb026bcfaf718b366d6a5e6c542dd34433e",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable": "db8afb258f5d2d4df9dd082ca29e0008a17f28250c9f5f7522dbdb8432fa6443"
+    },
+    "binders": {
+      "DistributedSourceSimulation.witness_zero_gk": 0,
+      "DistributedSourceSimulation.witness_not_markovRealizable": 0,
+      "DistributedSourceSimulation.witness_exactSimulable": 2,
+      "DistributedSourceSimulation.witness_simulable": 2,
+      "DistributedSourceSimulation.not_conjecture_1": 0,
+      "DistributedSourceSimulation.markovRealizable_imp_simulable": 13
+    },
+    "witness_coverage": {
+      "DistributedSourceSimulation.witness_zero_gk": "inapplicable",
+      "DistributedSourceSimulation.witness_not_markovRealizable": "inapplicable",
+      "DistributedSourceSimulation.witness_exactSimulable": "required",
+      "DistributedSourceSimulation.witness_simulable": "required",
+      "DistributedSourceSimulation.not_conjecture_1": "inapplicable",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable": "required"
+    },
+    "nonvacuity": {
+      "DistributedSourceSimulation.witness_zero_gk": "True",
+      "DistributedSourceSimulation.witness_not_markovRealizable": "True",
+      "DistributedSourceSimulation.witness_exactSimulable": "∃ (n : ℕ) (_ : 2 ≤ n), True",
+      "DistributedSourceSimulation.witness_simulable": "∃ (ε : ℝ) (_ : ε > 0), True",
+      "DistributedSourceSimulation.not_conjecture_1": "True",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable": "∃ (U : Type u_1) (V : Type u_2) (X : Type u_3) (Y : Type u_4) (inst : Fintype U) (inst_1 : Fintype V) (inst_2 : Fintype X) (inst_3 : Fintype Y) (pUV : U × V → ℝ) (pXY : X × Y → ℝ) (_ : DistributedSourceSimulation.MarkovRealizable pUV pXY) (ε : ℝ) (_ : ε > 0), True"
+    },
+    "witnesses": {
+      "DistributedSourceSimulation.markovRealizable_imp_simulable": [
+        "DistributedSourceSimulation.markovRealizable_imp_simulable_nonvacuous"
+      ],
+      "DistributedSourceSimulation.not_conjecture_1": [],
+      "DistributedSourceSimulation.witness_exactSimulable": [
+        "DistributedSourceSimulation.witness_exactSimulable_nonvacuous"
+      ],
+      "DistributedSourceSimulation.witness_not_markovRealizable": [],
+      "DistributedSourceSimulation.witness_simulable": [
+        "DistributedSourceSimulation.witness_simulable_nonvacuous"
+      ],
+      "DistributedSourceSimulation.witness_zero_gk": []
+    },
+    "surface": [
+      "DistributedSourceSimulation.gkCommonInfo",
+      "DistributedSourceSimulation.entropyOf",
+      "DistributedSourceSimulation.AgreesAS",
+      "DistributedSourceSimulation.pXY0",
+      "DistributedSourceSimulation.chX0",
+      "DistributedSourceSimulation.pX0",
+      "DistributedSourceSimulation.pUV0",
+      "DistributedSourceSimulation.chU0",
+      "DistributedSourceSimulation.eps0",
+      "DistributedSourceSimulation.pU0",
+      "DistributedSourceSimulation.IsPMF",
+      "DistributedSourceSimulation.MarkovRealizable",
+      "DistributedSourceSimulation.IsKernel",
+      "DistributedSourceSimulation.ExactSimulable",
+      "DistributedSourceSimulation.iidPair",
+      "DistributedSourceSimulation.inducedDist",
+      "DistributedSourceSimulation.Simulable",
+      "DistributedSourceSimulation.NEpsSimulable",
+      "DistributedSourceSimulation.KLLe"
+    ],
+    "domain_model_surface": [
+      "DistributedSourceSimulation.gkCommonInfo",
+      "DistributedSourceSimulation.entropyOf",
+      "DistributedSourceSimulation.AgreesAS",
+      "DistributedSourceSimulation.pXY0",
+      "DistributedSourceSimulation.chX0",
+      "DistributedSourceSimulation.pX0",
+      "DistributedSourceSimulation.pUV0",
+      "DistributedSourceSimulation.chU0",
+      "DistributedSourceSimulation.eps0",
+      "DistributedSourceSimulation.pU0",
+      "DistributedSourceSimulation.IsPMF",
+      "DistributedSourceSimulation.MarkovRealizable",
+      "DistributedSourceSimulation.IsKernel",
+      "DistributedSourceSimulation.ExactSimulable",
+      "DistributedSourceSimulation.iidPair",
+      "DistributedSourceSimulation.inducedDist",
+      "DistributedSourceSimulation.Simulable",
+      "DistributedSourceSimulation.NEpsSimulable",
+      "DistributedSourceSimulation.KLLe"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "DistributedSourceSimulation.KLLe",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "DistributedSourceSimulation.KLLe",
+        "details": [
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "DistributedSourceSimulation.chX0",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "DistributedSourceSimulation.eps0",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "DistributedSourceSimulation.gkCommonInfo",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "DistributedSourceSimulation.pU0",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "DistributedSourceSimulation.pX0",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.MarkovRealizable"
+        ],
+        "name": "DistributedSourceSimulation.sanity_identity_markov",
+        "statement": "∀ {U : Type u_1} {V : Type u_2} [inst : Fintype U] [inst_1 : Fintype V] [DecidableEq U] [DecidableEq V] (p : U × V → ℝ), DistributedSourceSimulation.MarkovRealizable p p"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.IsKernel"
+        ],
+        "name": "DistributedSourceSimulation.not_isKernel_zero",
+        "statement": "¬DistributedSourceSimulation.IsKernel fun (x x_1 : Bool) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.NEpsSimulable",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.nEpsSimulable_diagBool",
+        "statement": "DistributedSourceSimulation.NEpsSimulable DistributedSourceSimulation.diagBool DistributedSourceSimulation.diagBool 1 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.pX0"
+        ],
+        "name": "DistributedSourceSimulation.pX0_values_check",
+        "statement": "DistributedSourceSimulation.pX0 false = 1 / 4 ∧ DistributedSourceSimulation.pX0 true = 3 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.chX0"
+        ],
+        "name": "DistributedSourceSimulation.chX0_mismatch_ne_one",
+        "statement": "DistributedSourceSimulation.chX0 false (some true) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.IsPMF",
+          "DistributedSourceSimulation.pXY0"
+        ],
+        "name": "DistributedSourceSimulation.isPMF_witness_pXY0",
+        "statement": "DistributedSourceSimulation.IsPMF DistributedSourceSimulation.pXY0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.pXY0"
+        ],
+        "name": "DistributedSourceSimulation.pXY0_mismatch_ne_one",
+        "statement": "DistributedSourceSimulation.pXY0 (false, some true) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.iidPair",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.iidPair_one_diagBool",
+        "statement": "DistributedSourceSimulation.iidPair DistributedSourceSimulation.diagBool 1 (fun (x : Fin 1) => false, fun (x : Fin 1) => false) = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.pXY0"
+        ],
+        "name": "DistributedSourceSimulation.pXY0_none_check",
+        "statement": "DistributedSourceSimulation.pXY0 (false, none) = 1 / 64"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.AgreesAS",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.agreesAS_id_diagBool",
+        "statement": "DistributedSourceSimulation.AgreesAS DistributedSourceSimulation.diagBool id id"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.KLLe",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.klLe_self_zero",
+        "statement": "DistributedSourceSimulation.KLLe DistributedSourceSimulation.diagBool DistributedSourceSimulation.diagBool 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.inducedDist",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.inducedDist_identity_one",
+        "statement": "DistributedSourceSimulation.inducedDist DistributedSourceSimulation.diagBool 1 (fun (u x : Fin 1 → Bool) => if u = x then 1 else 0) (fun (v y : Fin 1 → Bool) => if v = y then 1 else 0) (fun (x : Fin 1) => false, fun (x : Fin 1) => false) = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.chU0",
+          "DistributedSourceSimulation.eps0"
+        ],
+        "name": "DistributedSourceSimulation.chU0_none_check",
+        "statement": "DistributedSourceSimulation.chU0 0 none = DistributedSourceSimulation.eps0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.NEpsSimulable",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.markovRealizable_imp_simulable_witness",
+        "statement": "∃ (N : ℕ), ∀ n ≥ N, DistributedSourceSimulation.NEpsSimulable DistributedSourceSimulation.diagBool DistributedSourceSimulation.diagBool n 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.KLLe",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.not_klLe_violated_support",
+        "statement": "¬DistributedSourceSimulation.KLLe (fun (x : Bool × Bool) => 1 / 4) DistributedSourceSimulation.diagBool 10"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.inducedDist",
+          "DistributedSourceSimulation.pUnit",
+          "DistributedSourceSimulation.iidPair",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.inducedDist_const_ne_diagBool",
+        "statement": "(DistributedSourceSimulation.inducedDist DistributedSourceSimulation.pUnit 1 (fun (x : Fin 1 → Unit) (x_1 : Fin 1 → Bool) => if x_1 = fun (x : Fin 1) => false then 1 else 0) fun (x : Fin 1 → Unit) (y : Fin 1 → Bool) => if y = fun (x : Fin 1) => true then 1 else 0) ≠ DistributedSourceSimulation.iidPair DistributedSourceSimulation.diagBool 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "DistributedSourceSimulation.witness_exactSimulable_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.chX0"
+        ],
+        "name": "DistributedSourceSimulation.chX0_none_check",
+        "statement": "DistributedSourceSimulation.chX0 false none = 1 / 16"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.eps0"
+        ],
+        "name": "DistributedSourceSimulation.eps0_ne_zero",
+        "statement": "DistributedSourceSimulation.eps0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.Simulable",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.simulable_diagBool_self",
+        "statement": "DistributedSourceSimulation.Simulable DistributedSourceSimulation.diagBool DistributedSourceSimulation.diagBool"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.entropyOf",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.entropyOf_id_diagBool_ne_zero",
+        "statement": "DistributedSourceSimulation.entropyOf DistributedSourceSimulation.diagBool id ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.IsPMF",
+          "DistributedSourceSimulation.pUV0"
+        ],
+        "name": "DistributedSourceSimulation.isPMF_witness_pUV0",
+        "statement": "DistributedSourceSimulation.IsPMF DistributedSourceSimulation.pUV0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.pU0"
+        ],
+        "name": "DistributedSourceSimulation.pU0_zero_ne_quarter",
+        "statement": "DistributedSourceSimulation.pU0 0 ≠ 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.pUV0"
+        ],
+        "name": "DistributedSourceSimulation.pUV0_mismatch_ne_one",
+        "statement": "DistributedSourceSimulation.pUV0 (0, some 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.IsKernel"
+        ],
+        "name": "DistributedSourceSimulation.isKernel_identity_bool",
+        "statement": "DistributedSourceSimulation.IsKernel fun (u x : Bool) => if u = x then 1 else 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.Simulable",
+          "DistributedSourceSimulation.pUnit",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.not_simulable_unit_diagBool",
+        "statement": "¬DistributedSourceSimulation.Simulable DistributedSourceSimulation.pUnit DistributedSourceSimulation.diagBool"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.IsPMF"
+        ],
+        "name": "DistributedSourceSimulation.not_isPMF_zero",
+        "statement": "¬DistributedSourceSimulation.IsPMF fun (x : Bool) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.gkCommonInfo",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.gkCommonInfo_diagBool_ne_zero",
+        "statement": "DistributedSourceSimulation.gkCommonInfo DistributedSourceSimulation.diagBool ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.entropyOf",
+          "DistributedSourceSimulation.gkCommonInfo"
+        ],
+        "name": "DistributedSourceSimulation.entropyOf_le_gkCommonInfo",
+        "statement": "∀ {U : Type u_1} {V : Type u_2} {K : Type u_3} [inst : Fintype U] [inst_1 : Fintype V] [inst_2 : Fintype K] [inst_3 : DecidableEq U] [inst_4 : DecidableEq K] (pUV : U × V → ℝ), DistributedSourceSimulation.IsPMF pUV → ∀ (f : U → K) (g : V → K), DistributedSourceSimulation.AgreesAS pUV f g → DistributedSourceSimulation.entropyOf pUV f ≤ DistributedSourceSimulation.gkCommonInfo pUV"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.pX0"
+        ],
+        "name": "DistributedSourceSimulation.pX0_false_ne_half",
+        "statement": "DistributedSourceSimulation.pX0 false ≠ 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.AgreesAS",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.not_agreesAS_swap_diagBool",
+        "statement": "¬DistributedSourceSimulation.AgreesAS DistributedSourceSimulation.diagBool id not"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.entropyOf",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.entropyOf_id_diagBool",
+        "statement": "DistributedSourceSimulation.entropyOf DistributedSourceSimulation.diagBool id = Real.log 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.pU0"
+        ],
+        "name": "DistributedSourceSimulation.pU0_values_check",
+        "statement": "DistributedSourceSimulation.pU0 0 = 1 / 8 ∧ DistributedSourceSimulation.pU0 1 = 3 / 8 ∧ DistributedSourceSimulation.pU0 2 = 4 / 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "DistributedSourceSimulation.witness_simulable_nonvacuous",
+        "statement": "∃ (ε : ℝ) (_ : ε > 0), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.chU0"
+        ],
+        "name": "DistributedSourceSimulation.chU0_mismatch_ne_one",
+        "statement": "DistributedSourceSimulation.chU0 0 (some 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.iidPair",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.iidPair_mismatch_ne_one",
+        "statement": "DistributedSourceSimulation.iidPair DistributedSourceSimulation.diagBool 1 (fun (x : Fin 1) => false, fun (x : Fin 1) => true) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.ExactSimulable",
+          "DistributedSourceSimulation.pUV0",
+          "DistributedSourceSimulation.pXY0"
+        ],
+        "name": "DistributedSourceSimulation.exactSimulable_witness_two",
+        "statement": "DistributedSourceSimulation.ExactSimulable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.pUV0"
+        ],
+        "name": "DistributedSourceSimulation.pUV0_none_check",
+        "statement": "DistributedSourceSimulation.pUV0 (0, none) = 1 / 800000"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.MarkovRealizable",
+          "DistributedSourceSimulation.pUnit",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.not_markovRealizable_unit_diagBool",
+        "statement": "¬DistributedSourceSimulation.MarkovRealizable DistributedSourceSimulation.pUnit DistributedSourceSimulation.diagBool"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.NEpsSimulable",
+          "DistributedSourceSimulation.pUV0",
+          "DistributedSourceSimulation.pXY0"
+        ],
+        "name": "DistributedSourceSimulation.witness_simulable_witness",
+        "statement": "∃ (N : ℕ), ∀ n ≥ N, DistributedSourceSimulation.NEpsSimulable DistributedSourceSimulation.pUV0 DistributedSourceSimulation.pXY0 n 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.eps0"
+        ],
+        "name": "DistributedSourceSimulation.eps0_pos_check",
+        "statement": "0 < DistributedSourceSimulation.eps0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.ExactSimulable",
+          "DistributedSourceSimulation.pUnit",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.not_exactSimulable_unit_diagBool",
+        "statement": "¬DistributedSourceSimulation.ExactSimulable DistributedSourceSimulation.pUnit DistributedSourceSimulation.diagBool 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.gkCommonInfo",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.gkCommonInfo_diagBool_pos",
+        "statement": "0 < DistributedSourceSimulation.gkCommonInfo DistributedSourceSimulation.diagBool"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.KLLe",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.not_klLe_neg_eps",
+        "statement": "¬DistributedSourceSimulation.KLLe DistributedSourceSimulation.diagBool DistributedSourceSimulation.diagBool (-1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DistributedSourceSimulation.NEpsSimulable",
+          "DistributedSourceSimulation.pUnit",
+          "DistributedSourceSimulation.diagBool"
+        ],
+        "name": "DistributedSourceSimulation.not_nEpsSimulable_unit_diagBool",
+        "statement": "¬DistributedSourceSimulation.NEpsSimulable DistributedSourceSimulation.pUnit DistributedSourceSimulation.diagBool 1 (1 / 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DistributedSourceSimulation.MarkovRealizable"
+        ],
+        "name": "DistributedSourceSimulation.markovRealizable_imp_simulable_nonvacuous",
+        "statement": "∃ (U : Type) (V : Type) (X : Type) (Y : Type) (x : Fintype U) (x_1 : Fintype V) (x_2 : Fintype X) (x_3 : Fintype Y) (pUV : U × V → ℝ) (pXY : X × Y → ℝ) (_ : DistributedSourceSimulation.MarkovRealizable pUV pXY) (ε : ℝ) (_ : ε > 0), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "DistributedSourceSimulation.agreesAS_id_diagBool",
+        "DistributedSourceSimulation.chU0_none_check",
+        "DistributedSourceSimulation.chX0_none_check",
+        "DistributedSourceSimulation.entropyOf_id_diagBool",
+        "DistributedSourceSimulation.entropyOf_le_gkCommonInfo",
+        "DistributedSourceSimulation.eps0_pos_check",
+        "DistributedSourceSimulation.exactSimulable_witness_two",
+        "DistributedSourceSimulation.gkCommonInfo_diagBool_pos",
+        "DistributedSourceSimulation.iidPair_one_diagBool",
+        "DistributedSourceSimulation.inducedDist_identity_one",
+        "DistributedSourceSimulation.isKernel_identity_bool",
+        "DistributedSourceSimulation.isPMF_witness_pUV0",
+        "DistributedSourceSimulation.isPMF_witness_pXY0",
+        "DistributedSourceSimulation.klLe_self_zero",
+        "DistributedSourceSimulation.markovRealizable_imp_simulable_witness",
+        "DistributedSourceSimulation.nEpsSimulable_diagBool",
+        "DistributedSourceSimulation.pU0_values_check",
+        "DistributedSourceSimulation.pUV0_none_check",
+        "DistributedSourceSimulation.pX0_values_check",
+        "DistributedSourceSimulation.pXY0_none_check",
+        "DistributedSourceSimulation.sanity_identity_markov",
+        "DistributedSourceSimulation.simulable_diagBool_self",
+        "DistributedSourceSimulation.witness_simulable_witness"
+      ],
+      "negative": [
+        "DistributedSourceSimulation.chU0_mismatch_ne_one",
+        "DistributedSourceSimulation.chX0_mismatch_ne_one",
+        "DistributedSourceSimulation.entropyOf_id_diagBool_ne_zero",
+        "DistributedSourceSimulation.eps0_ne_zero",
+        "DistributedSourceSimulation.gkCommonInfo_diagBool_ne_zero",
+        "DistributedSourceSimulation.iidPair_mismatch_ne_one",
+        "DistributedSourceSimulation.inducedDist_const_ne_diagBool",
+        "DistributedSourceSimulation.not_agreesAS_swap_diagBool",
+        "DistributedSourceSimulation.not_exactSimulable_unit_diagBool",
+        "DistributedSourceSimulation.not_isKernel_zero",
+        "DistributedSourceSimulation.not_isPMF_zero",
+        "DistributedSourceSimulation.not_klLe_neg_eps",
+        "DistributedSourceSimulation.not_klLe_violated_support",
+        "DistributedSourceSimulation.not_markovRealizable_unit_diagBool",
+        "DistributedSourceSimulation.not_nEpsSimulable_unit_diagBool",
+        "DistributedSourceSimulation.not_simulable_unit_diagBool",
+        "DistributedSourceSimulation.pU0_zero_ne_quarter",
+        "DistributedSourceSimulation.pUV0_mismatch_ne_one",
+        "DistributedSourceSimulation.pX0_false_ne_half",
+        "DistributedSourceSimulation.pXY0_mismatch_ne_one"
+      ]
+    }
+  }
+}

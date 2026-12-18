@@ -1,0 +1,72 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+-/
+module
+
+public import DistributedSourceSimulation.Basic
+public import DistributedSourceSimulation.Sanity
+
+/-!
+# DistributedSourceSimulation Verification Entrypoint
+
+Audits every explicitly queried public theorem exported by `Basic.lean` (all 6 compared
+theorems matching `Challenge.lean`) and `Sanity.lean` (all 46 sanity, invariance, witness,
+affirmative, and negative definition checks) via `#print axioms`, restricting axioms to
+`{propext, Classical.choice, Quot.sound}` (zero `sorry`, zero `native_decide`).
+Compiler-generated auxiliary equations and privately imported helper lemmas in `Disproof.lean`
+are not separately queried here.
+-/
+
+#print axioms DistributedSourceSimulation.witness_zero_gk
+#print axioms DistributedSourceSimulation.witness_not_markovRealizable
+#print axioms DistributedSourceSimulation.witness_exactSimulable
+#print axioms DistributedSourceSimulation.witness_simulable
+#print axioms DistributedSourceSimulation.not_conjecture_1
+#print axioms DistributedSourceSimulation.markovRealizable_imp_simulable
+#print axioms DistributedSourceSimulation.entropyOf_le_gkCommonInfo
+#print axioms DistributedSourceSimulation.witness_exactSimulable_nonvacuous
+#print axioms DistributedSourceSimulation.witness_simulable_nonvacuous
+#print axioms DistributedSourceSimulation.sanity_identity_markov
+#print axioms DistributedSourceSimulation.markovRealizable_imp_simulable_nonvacuous
+#print axioms DistributedSourceSimulation.isPMF_witness_pUV0
+#print axioms DistributedSourceSimulation.isPMF_witness_pXY0
+#print axioms DistributedSourceSimulation.isKernel_identity_bool
+#print axioms DistributedSourceSimulation.klLe_self_zero
+#print axioms DistributedSourceSimulation.iidPair_one_diagBool
+#print axioms DistributedSourceSimulation.inducedDist_identity_one
+#print axioms DistributedSourceSimulation.nEpsSimulable_diagBool
+#print axioms DistributedSourceSimulation.simulable_diagBool_self
+#print axioms DistributedSourceSimulation.markovRealizable_imp_simulable_witness
+#print axioms DistributedSourceSimulation.witness_simulable_witness
+#print axioms DistributedSourceSimulation.exactSimulable_witness_two
+#print axioms DistributedSourceSimulation.agreesAS_id_diagBool
+#print axioms DistributedSourceSimulation.entropyOf_id_diagBool
+#print axioms DistributedSourceSimulation.gkCommonInfo_diagBool_pos
+#print axioms DistributedSourceSimulation.eps0_pos_check
+#print axioms DistributedSourceSimulation.pU0_values_check
+#print axioms DistributedSourceSimulation.pX0_values_check
+#print axioms DistributedSourceSimulation.chU0_none_check
+#print axioms DistributedSourceSimulation.chX0_none_check
+#print axioms DistributedSourceSimulation.pUV0_none_check
+#print axioms DistributedSourceSimulation.pXY0_none_check
+#print axioms DistributedSourceSimulation.not_isPMF_zero
+#print axioms DistributedSourceSimulation.not_isKernel_zero
+#print axioms DistributedSourceSimulation.not_klLe_neg_eps
+#print axioms DistributedSourceSimulation.not_klLe_violated_support
+#print axioms DistributedSourceSimulation.iidPair_mismatch_ne_one
+#print axioms DistributedSourceSimulation.inducedDist_const_ne_diagBool
+#print axioms DistributedSourceSimulation.not_nEpsSimulable_unit_diagBool
+#print axioms DistributedSourceSimulation.not_simulable_unit_diagBool
+#print axioms DistributedSourceSimulation.not_exactSimulable_unit_diagBool
+#print axioms DistributedSourceSimulation.not_markovRealizable_unit_diagBool
+#print axioms DistributedSourceSimulation.not_agreesAS_swap_diagBool
+#print axioms DistributedSourceSimulation.entropyOf_id_diagBool_ne_zero
+#print axioms DistributedSourceSimulation.gkCommonInfo_diagBool_ne_zero
+#print axioms DistributedSourceSimulation.eps0_ne_zero
+#print axioms DistributedSourceSimulation.pU0_zero_ne_quarter
+#print axioms DistributedSourceSimulation.pX0_false_ne_half
+#print axioms DistributedSourceSimulation.chU0_mismatch_ne_one
+#print axioms DistributedSourceSimulation.chX0_mismatch_ne_one
+#print axioms DistributedSourceSimulation.pUV0_mismatch_ne_one
+#print axioms DistributedSourceSimulation.pXY0_mismatch_ne_one

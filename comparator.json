@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DistributedSourceSimulation.witness_zero_gk",
+    "DistributedSourceSimulation.witness_not_markovRealizable",
+    "DistributedSourceSimulation.witness_exactSimulable",
+    "DistributedSourceSimulation.witness_simulable",
+    "DistributedSourceSimulation.not_conjecture_1",
+    "DistributedSourceSimulation.markovRealizable_imp_simulable"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

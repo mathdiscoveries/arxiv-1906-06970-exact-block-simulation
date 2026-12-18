@@ -1,0 +1,296 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "7a2443122503c93c9a2f134c0622acd1001a416998b3750d81d58ea118e852c7",
+  "discipline": "info-coding",
+  "scope": {
+    "axiom_reports": 50,
+    "specification_definitions": 19,
+    "compared_theorems": 6,
+    "supporting": 44,
+    "note": "axiom_reports counts the 50 standalone #print axioms queries in DistributedSourceSimulation/Verify.lean (6 compared theorems matching Challenge.lean and 44 Sanity.lean theorems); specification definitions in Spec.lean, Sanity helper definitions, and privately imported helper lemmas in Disproof.lean are not separately queried."
+  },
+  "claims": [
+    {
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "Both pUV0 and pXY0 are valid probability mass functions, and the witness source pUV0 has zero Gacs-Korner common information (C_GK(U;V) = 0).",
+      "lean_theorem": "DistributedSourceSimulation.witness_zero_gk",
+      "lean_statement_sha256": "4216a271baed24f27356bcd476ea255d25228c98cf0ee90a203f1f1c5be25665",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C2",
+      "is_main": true,
+      "informal_statement": "No scalar Markov chain X - U - V - Y realizes pXY0 from pUV0.",
+      "lean_theorem": "DistributedSourceSimulation.witness_not_markovRealizable",
+      "lean_statement_sha256": "d6951b3f524ac8ea25ae01d3d18b92f7865e5e12f71c666d56fc10269868497c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C3",
+      "is_main": true,
+      "informal_statement": "For every integer block length n >= 2, the target product law pXY0^{otimes n} is exactly simulable (zero KL divergence) from pUV0^{otimes n} without communication.",
+      "lean_theorem": "DistributedSourceSimulation.witness_exactSimulable",
+      "lean_statement_sha256": "4046407f09d39fffa64d4f7662994ff02c8ddbb38c1b88f8589b31a9c79ec653",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "DistributedSourceSimulation.witness_exactSimulable_nonvacuous"
+    },
+    {
+      "claim_id": "C4",
+      "is_main": true,
+      "informal_statement": "The target distribution pXY0 is simulable from pUV0 in unnormalized KL divergence.",
+      "lean_theorem": "DistributedSourceSimulation.witness_simulable",
+      "lean_statement_sha256": "75c1bd72a72f7adfd4c50d3a282c8623c09043801c1b0e8e8d6974ba62471c44",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "DistributedSourceSimulation.witness_simulable_nonvacuous"
+    },
+    {
+      "claim_id": "C5",
+      "is_main": true,
+      "informal_statement": "Conjecture 1 of Berg, Shayevitz, Kim, and Wang (`arXiv:1906.06970v1`) is false: it does not hold that for all finite alphabets $\\mathcal{U}, \\mathcal{V}, \\mathcal{X}, \\mathcal{Y}$ and all probability mass functions $p_{UV}$ and $p_{XY}$ with $C_{\\mathrm{GK}}(U;V) = 0$, $p_{XY}$ is simulable from $p_{UV}$ if and only if $X - U - V - Y$ forms a Markov chain.",
+      "lean_theorem": "DistributedSourceSimulation.not_conjecture_1",
+      "lean_statement_sha256": "4e42487bff729ebd9856ffbd0d704eb026bcfaf718b366d6a5e6c542dd34433e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C6",
+      "is_main": true,
+      "informal_statement": "For all finite alphabets $\\mathcal{U}, \\mathcal{V}, \\mathcal{X}, \\mathcal{Y}$ and all functions $p_{UV} : \\mathcal{U} \\times \\mathcal{V} \\to \\mathbb{R}$ and $p_{XY} : \\mathcal{X} \\times \\mathcal{Y} \\to \\mathbb{R}$ such that $p_{XY}$ is scalar Markov-realizable from $p_{UV}$ (via single-letter stochastic kernels $p_{X|U}$ and $p_{Y|V}$), $p_{XY}$ is simulable from $p_{UV}$ (confirming Proposition 2 of `arXiv:1906.06970v1` and that Conjecture 1 fails strictly in the forward implication).",
+      "lean_theorem": "DistributedSourceSimulation.markovRealizable_imp_simulable",
+      "lean_statement_sha256": "db8afb258f5d2d4df9dd082ca29e0008a17f28250c9f5f7522dbdb8432fa6443",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "DistributedSourceSimulation.markovRealizable_imp_simulable_nonvacuous"
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "DistributedSourceSimulation.IsPMF",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, joint discrete laws, and §2.1, probability mass functions",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Nonnegative real entries sum to one over the whole finite alphabet. This rules out empty PMF carriers. No strict positivity or uniformity is imposed."
+    },
+    {
+      "decl": "DistributedSourceSimulation.IsKernel",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and the preceding induced law",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Each input has a full PMF on the finite output, including at null inputs where arbitrary stochastic extensions are available. The input need not be finite in this helper."
+    },
+    {
+      "decl": "DistributedSourceSimulation.KLLe",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1), and §2.1, eq. (11)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For PMFs the support implication enforces P ≪ Q. Zero P contributes zero even at joint zeros. Positive P forces positive Q. The unnormalized sum is in nats, so a tolerance in bits converts by multiplying by ln 2."
+    },
+    {
+      "decl": "DistributedSourceSimulation.iidPair",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1), and §2.1, i.i.d. notation",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The product uses paired coordinates, preserving dependence within each letter. At n = 0 the empty word has mass one."
+    },
+    {
+      "decl": "DistributedSourceSimulation.inducedDist",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and the preceding induced law",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Sum over both full input words of source product times two local conditional factors. No message, common seed or forbidden dependence on the other input is available."
+    },
+    {
+      "decl": "DistributedSourceSimulation.NEpsSimulable",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and the preceding induced law",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Two existential stochastic kernels see entire local blocks. KL is from the induced law to the target product with a non-strict bound in nats. No division by n or memorylessness requirement."
+    },
+    {
+      "decl": "DistributedSourceSimulation.Simulable",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, text following eq. (1) and Remark 1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Rate one. Every ε > 0 has a threshold valid for all later n. Kernels can vary with ε and n. Positive rescaling of ε by ln 2 preserves this quantification."
+    },
+    {
+      "decl": "DistributedSourceSimulation.ExactSimulable",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and the preceding induced law",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "At fixed n the induced and target laws coincide as functions, including all null atoms. For PMFs this is equivalent to zero KL. This specializes the same local simulation model."
+    },
+    {
+      "decl": "DistributedSourceSimulation.MarkovRealizable",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, Proposition 2, Fig. 3 and Conjecture 1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The two stochastic rows multiply against the given source law and sum to each target cell, exactly the scalar chain coupling. C6 also uses this algebraic identity on arbitrary real arrays."
+    },
+    {
+      "decl": "DistributedSourceSimulation.AgreesAS",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (2), and §2.1, eq. (8), following Gács and Körner (1973)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The mass of the event f(u) = g(v) is one. Disagreement at null atoms is allowed. Decidable equality implements the indicator and is available classically."
+    },
+    {
+      "decl": "DistributedSourceSimulation.entropyOf",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (2), and §2.1, eq. (8), following Gács and Körner (1973)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Sum joint masses in each fiber of f, then sum −p ln p over labels. Zero fibers contribute zero. Nats equal bits times ln 2, preserving zero entropy."
+    },
+    {
+      "decl": "DistributedSourceSimulation.gkCommonInfo",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (2), and §2.1, eq. (8), following Gács and Körner (1973)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "PMFs give a finite nonempty set with constant maps. Its supremum is a maximum. entropyOf_le_gkCommonInfo moves arbitrary finite K labels injectively on the image of f into U, preserving entropy and agreement. Conversely U itself is eligible. Zero is unchanged by log base."
+    },
+    {
+      "decl": "DistributedSourceSimulation.eps0",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and Conjecture 1 (model for the new finite example)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The chosen source erasure probability is exactly 1/100000 = 10⁻⁵ in ℝ. It is independent of the tolerance in eq. (1)."
+    },
+    {
+      "decl": "DistributedSourceSimulation.pU0",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and Conjecture 1 (model for the new finite example)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The three Fin 3 masses are exactly (1,3,4)/8 in order. Each is positive and their sum is one."
+    },
+    {
+      "decl": "DistributedSourceSimulation.pX0",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and Conjecture 1 (model for the new finite example)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Bool encodes 0 by false and 1 by true with masses 1/4 and 3/4."
+    },
+    {
+      "decl": "DistributedSourceSimulation.chU0",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and Conjecture 1 (model for the new finite example)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Option adds one erasure symbol. Every row gives none mass 1/100000, the matching symbol 99999/100000 and each mismatch zero, hence input-independent erasure."
+    },
+    {
+      "decl": "DistributedSourceSimulation.chX0",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and Conjecture 1 (model for the new finite example)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For either bit the erasure mass is 1/16 and the matching mass 15/16. The opposite bit has zero mass."
+    },
+    {
+      "decl": "DistributedSourceSimulation.pUV0",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and Conjecture 1 (model for the new finite example)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The source joint law is the ternary mass times its erasure row. All 12 cells are accounted for, including three positive edges to none and six structural zeros."
+    },
+    {
+      "decl": "DistributedSourceSimulation.pXY0",
+      "discipline": "info-coding",
+      "canonical_reference": "Berg, Shayevitz, Kim, and Wang, Distributed Source Simulation With No Communication, arXiv:1906.06970v1, §1, eq. (1) and Conjecture 1 (model for the new finite example)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The target joint law multiplies the bit mass by its erasure row. In column order none, false, true the rows are (1,15,0)/64 and (3,0,45)/64."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "division_operator",
+      "declaration": "DistributedSourceSimulation.KLLe",
+      "justification": "The support condition excludes nonzero P over zero Q. Joint zeros have coefficient zero. Every other denominator is nonzero. C6 uses P = Q even outside the PMF domain."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "DistributedSourceSimulation.KLLe",
+      "justification": "For PMFs all nonzero terms have positive log arguments. A zero numerator kills the entire term, including 0/0. In C6 any nonzero signed entry divides by itself, giving log 1 = 0."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "DistributedSourceSimulation.chU0",
+      "justification": "The channel codomain and eps0 are real. The subtraction gives 99999/100000 > 0 in ℝ. The static warning does not indicate natural subtraction."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "DistributedSourceSimulation.chX0",
+      "justification": "The denominator 16 is positive in ℝ. The two nonzero probabilities 1/16 and 15/16 sum to one in each row."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "DistributedSourceSimulation.eps0",
+      "justification": "100000 is nonzero in ℝ, giving an exact value strictly between zero and one."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "DistributedSourceSimulation.gkCommonInfo",
+      "justification": "A joint PMF forces U inhabited. Identical constant labels attain zero, and finitely many maps give a bounded finite nonempty entropy set. Its real supremum is attained. C1 also proves the set is the singleton {0}."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "DistributedSourceSimulation.pU0",
+      "justification": "Real denominator 8 is positive. The numerators 1, 3, 4 sum to 8 and give three positive masses."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "DistributedSourceSimulation.pX0",
+      "justification": "Real denominator 4 is positive. The numerators 1 and 3 give a normalized pair without integer rounding."
+    }
+  ],
+  "shipped_source_files": 6
+}
