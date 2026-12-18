@@ -4,16 +4,16 @@
   "files": [
     {
       "path": "DistributedSourceSimulation/fidelity.json",
-      "source_sha256": "f2031dd50a72854b9d434419b961ce81461c4103f57c33a533a908414d66fb3b",
+      "source_sha256": "ef43c0989b5ccb40c6495783c6ed5653d1a9d550215ef61e2aa6a253777fe667",
       "source_lines": 327,
-      "reader_sha256": "73cfc8c983946a1495e4b42906923e1c2c6009692db20d430e96654eddba5c63",
-      "reader_lines": 296,
-      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+      "reader_sha256": "bfb97d5834e27a65261cea49605dff79cb4cecd047ae7bb7670d616fb777fa55",
+      "reader_lines": 295,
+      "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "DistributedSourceSimulation/receipt.json",
-      "source_sha256": "444965f870a9c5b824dd958b5076d389c86d14a2451bb1001660072ffc590e20",
-      "source_lines": 1755,
+      "source_sha256": "7fee7fe0811b2c6acbf3852f4745ef625266df1e68920ade3ff18adf6e9fafbc",
+      "source_lines": 1757,
       "reader_sha256": "4d19791b9984db210c88278c1a62ab5108aaa1b4e6f27353f88e1ef126ed64c7",
       "reader_lines": 1500,
       "summary": "standalone reader metadata export"

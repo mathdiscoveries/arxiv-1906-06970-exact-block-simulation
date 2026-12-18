@@ -3,11 +3,11 @@
   "sources_sha256": "7a2443122503c93c9a2f134c0622acd1001a416998b3750d81d58ea118e852c7",
   "discipline": "info-coding",
   "scope": {
-    "axiom_reports": 50,
+    "axiom_reports": 52,
     "specification_definitions": 19,
     "compared_theorems": 6,
-    "supporting": 44,
-    "note": "axiom_reports counts the 50 standalone #print axioms queries in DistributedSourceSimulation/Verify.lean (6 compared theorems matching Challenge.lean and 44 Sanity.lean theorems); specification definitions in Spec.lean, Sanity helper definitions, and privately imported helper lemmas in Disproof.lean are not separately queried."
+    "supporting": 46,
+    "note": "axiom_reports counts the 52 standalone #print axioms queries in DistributedSourceSimulation/Verify.lean (6 compared theorems matching Challenge.lean and 46 Sanity.lean theorems); specification definitions in Spec.lean, Sanity helper definitions, and privately imported helper lemmas in Disproof.lean are not separately queried."
   },
   "claims": [
     {
@@ -291,6 +291,5 @@
       "declaration": "DistributedSourceSimulation.pX0",
       "justification": "Real denominator 4 is positive. The numerators 1 and 3 give a normalized pair without integer rounding."
     }
-  ],
-  "shipped_source_files": 6
+  ]
 }
