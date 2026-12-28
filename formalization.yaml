@@ -126,6 +126,59 @@ sources:
     location: "https://doi.org/10.1137/0128010"
     relationship: background
     note: "SIAM J. Appl. Math. 28 (1975), no. 1, 100-113; classical study of sequences of correlated random variables, non-interactive simulation, and maximal correlation (Crossref metadata verified; paywalled full text not consulted)."
+  - title: "On Non-Interactive Simulation of Binary Random Variables"
+    authors:
+      - "Lei Yu"
+      - "Vincent Y. F. Tan"
+    id: "arXiv:1904.03932"
+    type: paper
+    location: "https://arxiv.org/abs/1904.03932"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "From Blackwell Dominance in Large Samples to Renyi Divergences and Back Again"
+    authors:
+      - "Xiaosheng Mu"
+      - "Luciano Pomatto"
+      - "Philipp Strack"
+      - "Omer Tamuz"
+    id: "arXiv:1906.02838"
+    type: paper
+    location: "https://arxiv.org/abs/1906.02838"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "One-Shot Distributed Source Simulation: As Quantum as it Can Get"
+    authors:
+      - "Ian George"
+      - "Min-Hsiu Hsieh"
+      - "Eric Chitambar"
+    id: "arXiv:2301.04301"
+    type: paper
+    location: "https://arxiv.org/abs/2301.04301"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On Non-Interactive Simulation of Distributed Sources with Finite Alphabets"
+    authors:
+      - "Hojat Allah Salehi"
+      - "Farhad Shirani"
+    id: "arXiv:2403.00989"
+    type: paper
+    location: "https://arxiv.org/abs/2403.00989"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Empirical Coordination of Quantum Correlations"
+    authors:
+      - "Husein Natur"
+      - "Uzi Pereg"
+    id: "doi:10.1109/ITW62417.2025.11240511"
+    type: paper
+    location: "https://doi.org/10.1109/ITW62417.2025.11240511"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "2025 IEEE Information Theory Workshop (ITW), Sept. 2025; external paper citing Berg et al., studying quantum empirical coordination rather than classical zero-communication source simulation (Crossref metadata verified; paywalled full text not consulted). Published/alternate record: arXiv:2412.17119."
 
 related_formalizations: []
 

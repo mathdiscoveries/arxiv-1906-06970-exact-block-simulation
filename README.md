@@ -30,6 +30,11 @@ This repository packages the `DistributedSourceSimulation` Lean 4.35 + Mathlib l
 - H. Natur and U. Pereg, *Empirical Coordination of Quantum Correlations*, *2025 IEEE Information Theory Workshop (ITW)*, `doi:10.1109/ITW62417.2025.11240511`, https://doi.org/10.1109/ITW62417.2025.11240511 (external citing work on quantum empirical coordination; Crossref metadata verified, paywalled full text not consulted).
 - A. D. Wyner, *The common information of two dependent random variables*, *IEEE Trans. Inf. Theory* **21** (1975), no. 2, 163–179, `doi:10.1109/TIT.1975.1055346`, https://doi.org/10.1109/TIT.1975.1055346 (classical background; Crossref metadata verified, paywalled full text not consulted).
 - H. S. Witsenhausen, *On sequences of pairs of dependent random variables*, *SIAM J. Appl. Math.* **28** (1975), no. 1, 100–113, `doi:10.1137/0128010`, https://doi.org/10.1137/0128010 (classical background; Crossref metadata verified, paywalled full text not consulted).
+- Lei Yu, Vincent Y. F. Tan, "On Non-Interactive Simulation of Binary Random Variables" ([arXiv:1904.03932](https://arxiv.org/abs/1904.03932)).
+- Xiaosheng Mu, Luciano Pomatto, Philipp Strack, Omer Tamuz, "From Blackwell Dominance in Large Samples to Renyi Divergences and Back Again" ([arXiv:1906.02838](https://arxiv.org/abs/1906.02838)).
+- Ian George, Min-Hsiu Hsieh, Eric Chitambar, "One-Shot Distributed Source Simulation: As Quantum as it Can Get" ([arXiv:2301.04301](https://arxiv.org/abs/2301.04301)).
+- Hojat Allah Salehi, Farhad Shirani, "On Non-Interactive Simulation of Distributed Sources with Finite Alphabets" ([arXiv:2403.00989](https://arxiv.org/abs/2403.00989)).
+- **Husein Natur, Uzi Pereg**, *"Empirical Coordination of Quantum Correlations"* ([arXiv:2412.17119](https://arxiv.org/abs/2412.17119))
 
 ## Build and Check
 
