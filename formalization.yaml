@@ -33,8 +33,8 @@ sources:
     id: "arxiv:1906.06970"
     type: paper
     location: "https://arxiv.org/abs/1906.06970"
-    relationship: background
-    note: "arXiv:1906.06970v1 (17 June 2019), read in full text. Section 1 defines distributed source simulation (eq. (1)), Gacs-Korner common information (eq. (2)), Proposition 2 (analog solution), and states Conjecture 1 (p. 4), which this formalization refutes. Later published in IEEE Trans. Inf. Theory 67 (2021), no. 2, 886-901 (doi:10.1109/TIT.2020.3034469; Crossref metadata verified, paywalled journal full text not consulted)."
+    relationship: adapts
+    note: "arXiv:1906.06970v1 (17 June 2019), read in full text. Section 1 defines distributed source simulation (eq. (1)), Gacs-Korner common information (eq. (2)), Proposition 2 (analog solution), and states Conjecture 1 (p. 4), which this formalization refutes. The compared theorem markovRealizable_imp_simulable extends the product memoryless-channel argument of Proposition 2 from finite probability mass functions to finite real-valued tables under the formal support-and-log-ratio criterion. Later published in IEEE Trans. Inf. Theory 67 (2021), no. 2, 886-901 (doi:10.1109/TIT.2020.3034469; Crossref metadata verified, paywalled journal full text not consulted)."
   - title: "On Non-Interactive Simulation of Joint Distributions"
     authors:
       - "Sudeep Kamath"
@@ -53,7 +53,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/1607.04322"
     relationship: background
-    note: "arXiv:1607.04322v1 (2016), Section 1 read directly; proves decidability of one-pair non-interactive simulation for binary targets."
+    note: "arXiv:1607.04322v1 (2016), Section 1 read directly. Theorem 2.3 proves decidability of the one-pair total variation gap problem for binary targets."
   - title: "Non interactive simulation of correlated distributions is decidable"
     authors:
       - "Anindya De"
@@ -63,7 +63,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/1701.01485"
     relationship: background
-    note: "arXiv:1701.01485v2 (SODA 2018), Section 1 read directly; extends decidability of one-pair non-interactive simulation to arbitrary finite target alphabets."
+    note: "arXiv:1701.01485v2 (SODA 2018), Section 1 read directly. Theorem 1.1 extends decidability of the one-pair total variation gap problem to arbitrary finite target alphabets."
   - title: "Distributed Channel Synthesis"
     authors:
       - "Paul Cuff"
@@ -109,7 +109,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1109/ITW62417.2025.11240511"
     relationship: background
-    note: "2025 IEEE Information Theory Workshop (ITW), Sept. 2025; external paper citing Berg et al., studying quantum empirical coordination rather than classical zero-communication source simulation (Crossref metadata verified; paywalled full text not consulted)."
+    note: "2025 IEEE Information Theory Workshop (ITW), Sept. 2025; external paper citing Berg et al., studying quantum empirical coordination rather than classical zero-communication source simulation (Crossref metadata verified; paywalled full text not consulted). Published/alternate record: arXiv:2412.17119."
   - title: "The common information of two dependent random variables"
     authors:
       - "Aaron D. Wyner"
@@ -169,16 +169,6 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Background prior-work reference surfaced in litsearch."
-  - title: "Empirical Coordination of Quantum Correlations"
-    authors:
-      - "Husein Natur"
-      - "Uzi Pereg"
-    id: "doi:10.1109/ITW62417.2025.11240511"
-    type: paper
-    location: "https://doi.org/10.1109/ITW62417.2025.11240511"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "2025 IEEE Information Theory Workshop (ITW), Sept. 2025; external paper citing Berg et al., studying quantum empirical coordination rather than classical zero-communication source simulation (Crossref metadata verified; paywalled full text not consulted). Published/alternate record: arXiv:2412.17119."
 
 related_formalizations: []
 

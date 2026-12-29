@@ -11,12 +11,12 @@ import Mathlib.Analysis.Complex.ExponentialBounds
 /-!
 # Sanity Checks for `DistributedSourceSimulation`
 
-Named affirmative tests, negative mutant tests, hypothesis-satisfiability witnesses, and
-equivalence checks for every specification definition in `Spec.lean` / `Challenge.lean`:
+Named affirmative and negative tests covering every specification definition in `Spec.lean` / `Challenge.lean`,
+hypothesis-satisfiability witnesses, and a label-alphabet check for `gkCommonInfo`:
 - Label-alphabet invariance of `gkCommonInfo`: for any finite label type `K` and any
   `f : U → K`, `g : V → K` agreeing a.s. under a valid PMF `pUV`,
   `entropyOf pUV f ≤ gkCommonInfo pUV`.
-- Positive Gács-Körner common information witness (`diagBool` has `C_GK = log 2 > 0`).
+- Positive Gács-Körner common information witness (the identity label on `diagBool` has entropy `log 2`, giving `C_GK ≥ log 2 > 0`).
 - Hypothesis-satisfiability witnesses for `witness_exactSimulable`, `witness_simulable`,
   and `markovRealizable_imp_simulable`.
 - Affirmative and negative checks covering `IsPMF`, `IsKernel`, `KLLe`, `iidPair`,

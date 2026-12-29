@@ -34,7 +34,6 @@ This repository packages the `DistributedSourceSimulation` Lean 4.35 + Mathlib l
 - Xiaosheng Mu, Luciano Pomatto, Philipp Strack, Omer Tamuz, "From Blackwell Dominance in Large Samples to Renyi Divergences and Back Again" ([arXiv:1906.02838](https://arxiv.org/abs/1906.02838)).
 - Ian George, Min-Hsiu Hsieh, Eric Chitambar, "One-Shot Distributed Source Simulation: As Quantum as it Can Get" ([arXiv:2301.04301](https://arxiv.org/abs/2301.04301)).
 - Hojat Allah Salehi, Farhad Shirani, "On Non-Interactive Simulation of Distributed Sources with Finite Alphabets" ([arXiv:2403.00989](https://arxiv.org/abs/2403.00989)).
-- **Husein Natur, Uzi Pereg**, *"Empirical Coordination of Quantum Correlations"* ([arXiv:2412.17119](https://arxiv.org/abs/2412.17119))
 
 ## Build and Check
 
@@ -50,4 +49,4 @@ lake env lean DistributedSourceSimulation/Sanity.lean
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline after submission.
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.

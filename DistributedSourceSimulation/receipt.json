@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "DistributedSourceSimulation/Verify.lean",
-  "print_axioms_statements": 52,
+  "declarations_verified": 52,
+  "axioms_stdout_sha256": "538a02d13580d47ab9161a58ad39a87f8070a50f36a1d075e37cfc8a1234fcef",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -139,367 +140,6 @@
     },
     "errors": []
   },
-  "target": "DistributedSourceSimulation",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "DistributedSourceSimulation/Sanity.lean",
-  "source_files": 6,
-  "sources_sha256": "7a2443122503c93c9a2f134c0622acd1001a416998b3750d81d58ea118e852c7",
-  "per_file_sha256": {
-    "DistributedSourceSimulation.lean": "78f5c6a1cca14a61171cdad7ca7e9ae9b8f8743713caf1f98f5aaa951ff4e657",
-    "DistributedSourceSimulation/Basic.lean": "34105417ee561c10c22bf471aeab8ebbfac54fb975b5044b7d8cb6762a5cd475",
-    "DistributedSourceSimulation/Disproof.lean": "bc4ae28e4f7de70202a1f69541f02720cc125a9969de711089d826208436fb38",
-    "DistributedSourceSimulation/Sanity.lean": "4d0ffba9303cc888bd25c6dddfb2c4a13384419d573aeec0308d27bec9adf090",
-    "DistributedSourceSimulation/Spec.lean": "d24c227b60d452726a26ff10a2cce2f3160e4a635779630ab13310e055264ac4",
-    "DistributedSourceSimulation/Verify.lean": "f1405cdf019bc1c2199ac08c2dc5927e65a29e10fc94d694218e7595017b1641"
-  },
-  "inputs_sha256": {
-    "DistributedSourceSimulation/Verify.lean": "f1405cdf019bc1c2199ac08c2dc5927e65a29e10fc94d694218e7595017b1641",
-    "DistributedSourceSimulation.lean": "78f5c6a1cca14a61171cdad7ca7e9ae9b8f8743713caf1f98f5aaa951ff4e657",
-    "DistributedSourceSimulation/Basic.lean": "34105417ee561c10c22bf471aeab8ebbfac54fb975b5044b7d8cb6762a5cd475",
-    "DistributedSourceSimulation/Disproof.lean": "bc4ae28e4f7de70202a1f69541f02720cc125a9969de711089d826208436fb38",
-    "DistributedSourceSimulation/Sanity.lean": "4d0ffba9303cc888bd25c6dddfb2c4a13384419d573aeec0308d27bec9adf090",
-    "DistributedSourceSimulation/Spec.lean": "d24c227b60d452726a26ff10a2cce2f3160e4a635779630ab13310e055264ac4",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "e1b8e92d3deb39934ff979ca4d92aa46382d9419297314bebb549863a70525e2"
-  },
-  "per_file_code_signatures": {
-    "DistributedSourceSimulation.lean": {
-      "code_sha256": "1bdde87636c2e4350e9903df8b7090d9b0fbd433b28a13475c1f558b16e1c6ec",
-      "code_lines": 5,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DistributedSourceSimulation/Basic.lean": {
-      "code_sha256": "95423190b01f2cc4cc5ab3c3c265a478298b4e1029245ca2baf8115a43dc3a44",
-      "code_lines": 31,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DistributedSourceSimulation/Disproof.lean": {
-      "code_sha256": "6783bb31b30f351ec4228f84b8079fd2442c102dfa6b33e9b414a253efb2ac74",
-      "code_lines": 815,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          214,
-          false,
-          "decl_doc"
-        ],
-        [
-          218,
-          false,
-          "decl_doc"
-        ],
-        [
-          299,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DistributedSourceSimulation/Sanity.lean": {
-      "code_sha256": "ebc798fcce12b6f971d9a4b4cf08c5e57a6ddc0fec16b6c3acae3dc3222bfe43",
-      "code_lines": 379,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "mod_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          108,
-          false,
-          "mod_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ],
-        [
-          133,
-          false,
-          "mod_doc"
-        ],
-        [
-          181,
-          false,
-          "decl_doc"
-        ],
-        [
-          184,
-          false,
-          "decl_doc"
-        ],
-        [
-          212,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DistributedSourceSimulation/Spec.lean": {
-      "code_sha256": "05e06d09b531166c09427cdd97704b93a4837a2cb004969ec340eee379d7d258",
-      "code_lines": 73,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          68,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DistributedSourceSimulation/Verify.lean": {
-      "code_sha256": "84856a36a33783c7221bdfc008e399cd141e689027cd216d85fa819f2c812cc1",
-      "code_lines": 55,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "e1b8e92d3deb39934ff979ca4d92aa46382d9419297314bebb549863a70525e2",
-    "lakefile.toml": "d53154490393f99b7fd8c7fa0a23e6adb1add57506600b08f85a6096fbed9938"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "DistributedSourceSimulation.sanity_identity_markov",
-      "DistributedSourceSimulation.not_isKernel_zero",
-      "DistributedSourceSimulation.nEpsSimulable_diagBool",
-      "DistributedSourceSimulation.pX0_values_check",
-      "DistributedSourceSimulation.chX0_mismatch_ne_one",
-      "DistributedSourceSimulation.isPMF_witness_pXY0",
-      "DistributedSourceSimulation.pXY0_mismatch_ne_one",
-      "DistributedSourceSimulation.iidPair_one_diagBool",
-      "DistributedSourceSimulation.pXY0_none_check",
-      "DistributedSourceSimulation.agreesAS_id_diagBool",
-      "DistributedSourceSimulation.klLe_self_zero",
-      "DistributedSourceSimulation.inducedDist_identity_one",
-      "DistributedSourceSimulation.chU0_none_check",
-      "DistributedSourceSimulation.markovRealizable_imp_simulable_witness",
-      "DistributedSourceSimulation.not_klLe_violated_support",
-      "DistributedSourceSimulation.inducedDist_const_ne_diagBool",
-      "DistributedSourceSimulation.witness_exactSimulable_nonvacuous",
-      "DistributedSourceSimulation.chX0_none_check",
-      "DistributedSourceSimulation.eps0_ne_zero",
-      "DistributedSourceSimulation.simulable_diagBool_self",
-      "DistributedSourceSimulation.entropyOf_id_diagBool_ne_zero",
-      "DistributedSourceSimulation.isPMF_witness_pUV0",
-      "DistributedSourceSimulation.pU0_zero_ne_quarter",
-      "DistributedSourceSimulation.pUV0_mismatch_ne_one",
-      "DistributedSourceSimulation.isKernel_identity_bool",
-      "DistributedSourceSimulation.not_simulable_unit_diagBool",
-      "DistributedSourceSimulation.not_isPMF_zero",
-      "DistributedSourceSimulation.gkCommonInfo_diagBool_ne_zero",
-      "DistributedSourceSimulation.entropyOf_le_gkCommonInfo",
-      "DistributedSourceSimulation.pX0_false_ne_half",
-      "DistributedSourceSimulation.not_agreesAS_swap_diagBool",
-      "DistributedSourceSimulation.entropyOf_id_diagBool",
-      "DistributedSourceSimulation.pU0_values_check",
-      "DistributedSourceSimulation.witness_simulable_nonvacuous",
-      "DistributedSourceSimulation.chU0_mismatch_ne_one",
-      "DistributedSourceSimulation.iidPair_mismatch_ne_one",
-      "DistributedSourceSimulation.exactSimulable_witness_two",
-      "DistributedSourceSimulation.pUV0_none_check",
-      "DistributedSourceSimulation.not_markovRealizable_unit_diagBool",
-      "DistributedSourceSimulation.witness_simulable_witness",
-      "DistributedSourceSimulation.eps0_pos_check",
-      "DistributedSourceSimulation.not_exactSimulable_unit_diagBool",
-      "DistributedSourceSimulation.gkCommonInfo_diagBool_pos",
-      "DistributedSourceSimulation.not_klLe_neg_eps",
-      "DistributedSourceSimulation.not_nEpsSimulable_unit_diagBool",
-      "DistributedSourceSimulation.markovRealizable_imp_simulable_nonvacuous"
-    ],
-    "nonvacuous_witnesses": 3,
-    "positive_tests": 23,
-    "negative_tests": 20,
-    "errors": []
-  },
-  "declarations_verified": 52,
-  "axioms_stdout_sha256": "538a02d13580d47ab9161a58ad39a87f8070a50f36a1d075e37cfc8a1234fcef",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -592,9 +232,10 @@
       "DistributedSourceSimulation.pXY0 (DistributedSourceSimulation.Spec)"
     ],
     "custom_definition_count": 32,
-    "spec_comparator_checked": 29,
+    "spec_comparator_checked": 35,
     "spec_comparator_theorems_checked": 6,
-    "spec_comparator_definitions_checked": 23,
+    "spec_comparator_definitions_checked": 29,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -1496,5 +1137,364 @@
         "DistributedSourceSimulation.pXY0_mismatch_ne_one"
       ]
     }
+  },
+  "target": "DistributedSourceSimulation",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "DistributedSourceSimulation/Sanity.lean",
+  "source_files": 6,
+  "sources_sha256": "42852a552ab0f96140996657ce45a0cdfd07ae252be3bd30f1880ab6f380c7f0",
+  "per_file_sha256": {
+    "DistributedSourceSimulation.lean": "78f5c6a1cca14a61171cdad7ca7e9ae9b8f8743713caf1f98f5aaa951ff4e657",
+    "DistributedSourceSimulation/Basic.lean": "34105417ee561c10c22bf471aeab8ebbfac54fb975b5044b7d8cb6762a5cd475",
+    "DistributedSourceSimulation/Disproof.lean": "bc4ae28e4f7de70202a1f69541f02720cc125a9969de711089d826208436fb38",
+    "DistributedSourceSimulation/Sanity.lean": "6749f7dd1c5b23ce801a69f5bb228796231cfd8d62c56176247b229474f3c2d4",
+    "DistributedSourceSimulation/Spec.lean": "d24c227b60d452726a26ff10a2cce2f3160e4a635779630ab13310e055264ac4",
+    "DistributedSourceSimulation/Verify.lean": "f1405cdf019bc1c2199ac08c2dc5927e65a29e10fc94d694218e7595017b1641"
+  },
+  "inputs_sha256": {
+    "DistributedSourceSimulation/Verify.lean": "f1405cdf019bc1c2199ac08c2dc5927e65a29e10fc94d694218e7595017b1641",
+    "DistributedSourceSimulation.lean": "78f5c6a1cca14a61171cdad7ca7e9ae9b8f8743713caf1f98f5aaa951ff4e657",
+    "DistributedSourceSimulation/Basic.lean": "34105417ee561c10c22bf471aeab8ebbfac54fb975b5044b7d8cb6762a5cd475",
+    "DistributedSourceSimulation/Disproof.lean": "bc4ae28e4f7de70202a1f69541f02720cc125a9969de711089d826208436fb38",
+    "DistributedSourceSimulation/Sanity.lean": "6749f7dd1c5b23ce801a69f5bb228796231cfd8d62c56176247b229474f3c2d4",
+    "DistributedSourceSimulation/Spec.lean": "d24c227b60d452726a26ff10a2cce2f3160e4a635779630ab13310e055264ac4",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "e1b8e92d3deb39934ff979ca4d92aa46382d9419297314bebb549863a70525e2"
+  },
+  "per_file_code_signatures": {
+    "DistributedSourceSimulation.lean": {
+      "code_sha256": "1bdde87636c2e4350e9903df8b7090d9b0fbd433b28a13475c1f558b16e1c6ec",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DistributedSourceSimulation/Basic.lean": {
+      "code_sha256": "95423190b01f2cc4cc5ab3c3c265a478298b4e1029245ca2baf8115a43dc3a44",
+      "code_lines": 31,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DistributedSourceSimulation/Disproof.lean": {
+      "code_sha256": "6783bb31b30f351ec4228f84b8079fd2442c102dfa6b33e9b414a253efb2ac74",
+      "code_lines": 815,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DistributedSourceSimulation/Sanity.lean": {
+      "code_sha256": "ebc798fcce12b6f971d9a4b4cf08c5e57a6ddc0fec16b6c3acae3dc3222bfe43",
+      "code_lines": 379,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "mod_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DistributedSourceSimulation/Spec.lean": {
+      "code_sha256": "05e06d09b531166c09427cdd97704b93a4837a2cb004969ec340eee379d7d258",
+      "code_lines": 73,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DistributedSourceSimulation/Verify.lean": {
+      "code_sha256": "84856a36a33783c7221bdfc008e399cd141e689027cd216d85fa819f2c812cc1",
+      "code_lines": 55,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "e1b8e92d3deb39934ff979ca4d92aa46382d9419297314bebb549863a70525e2",
+    "lakefile.toml": "d53154490393f99b7fd8c7fa0a23e6adb1add57506600b08f85a6096fbed9938"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "DistributedSourceSimulation.sanity_identity_markov",
+      "DistributedSourceSimulation.not_isKernel_zero",
+      "DistributedSourceSimulation.nEpsSimulable_diagBool",
+      "DistributedSourceSimulation.pX0_values_check",
+      "DistributedSourceSimulation.chX0_mismatch_ne_one",
+      "DistributedSourceSimulation.isPMF_witness_pXY0",
+      "DistributedSourceSimulation.pXY0_mismatch_ne_one",
+      "DistributedSourceSimulation.iidPair_one_diagBool",
+      "DistributedSourceSimulation.pXY0_none_check",
+      "DistributedSourceSimulation.agreesAS_id_diagBool",
+      "DistributedSourceSimulation.klLe_self_zero",
+      "DistributedSourceSimulation.inducedDist_identity_one",
+      "DistributedSourceSimulation.chU0_none_check",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable_witness",
+      "DistributedSourceSimulation.not_klLe_violated_support",
+      "DistributedSourceSimulation.inducedDist_const_ne_diagBool",
+      "DistributedSourceSimulation.witness_exactSimulable_nonvacuous",
+      "DistributedSourceSimulation.chX0_none_check",
+      "DistributedSourceSimulation.eps0_ne_zero",
+      "DistributedSourceSimulation.simulable_diagBool_self",
+      "DistributedSourceSimulation.entropyOf_id_diagBool_ne_zero",
+      "DistributedSourceSimulation.isPMF_witness_pUV0",
+      "DistributedSourceSimulation.pU0_zero_ne_quarter",
+      "DistributedSourceSimulation.pUV0_mismatch_ne_one",
+      "DistributedSourceSimulation.isKernel_identity_bool",
+      "DistributedSourceSimulation.not_simulable_unit_diagBool",
+      "DistributedSourceSimulation.not_isPMF_zero",
+      "DistributedSourceSimulation.gkCommonInfo_diagBool_ne_zero",
+      "DistributedSourceSimulation.entropyOf_le_gkCommonInfo",
+      "DistributedSourceSimulation.pX0_false_ne_half",
+      "DistributedSourceSimulation.not_agreesAS_swap_diagBool",
+      "DistributedSourceSimulation.entropyOf_id_diagBool",
+      "DistributedSourceSimulation.pU0_values_check",
+      "DistributedSourceSimulation.witness_simulable_nonvacuous",
+      "DistributedSourceSimulation.chU0_mismatch_ne_one",
+      "DistributedSourceSimulation.iidPair_mismatch_ne_one",
+      "DistributedSourceSimulation.exactSimulable_witness_two",
+      "DistributedSourceSimulation.pUV0_none_check",
+      "DistributedSourceSimulation.not_markovRealizable_unit_diagBool",
+      "DistributedSourceSimulation.witness_simulable_witness",
+      "DistributedSourceSimulation.eps0_pos_check",
+      "DistributedSourceSimulation.not_exactSimulable_unit_diagBool",
+      "DistributedSourceSimulation.gkCommonInfo_diagBool_pos",
+      "DistributedSourceSimulation.not_klLe_neg_eps",
+      "DistributedSourceSimulation.not_nEpsSimulable_unit_diagBool",
+      "DistributedSourceSimulation.markovRealizable_imp_simulable_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 23,
+    "negative_tests": 20,
+    "errors": []
   }
 }
