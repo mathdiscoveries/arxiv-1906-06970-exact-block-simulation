@@ -1,4 +1,4 @@
-# Exact Block Simulation Without Communication: Disproof of a Conjecture of Berg, Shayevitz, Kim, and Wang
+# Refutation of Distributed Source Simulation Conjecture 1
 
 Lean 4.35 + Mathlib formalization packaged for the Palomar Registry.
 

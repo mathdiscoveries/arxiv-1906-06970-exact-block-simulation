@@ -5,7 +5,7 @@
       "orcid": "https://orcid.org/0000-0001-6221-9014"
     }
   ],
-  "title": "Exact Block Simulation Without Communication: Disproof of a Conjecture of Berg, Shayevitz, Kim, and Wang",
+  "title": "Refutation of Distributed Source Simulation Conjecture 1",
   "description": "Standalone Lean 4.35 + Mathlib formalization refuting Conjecture 1 of Berg, Shayevitz, Kim, and Wang (arXiv:1906.06970v1) on distributed source simulation without communication. All 6 of 6 tracked interfaces in comparator.json are proved unconditionally (zero sorry in Solution.lean and the proof library while Challenge.lean intentionally holds 6 Palomar Comparator sorry placeholders, zero native_decide, zero external barriers, standard axioms only): the finite erasure source-target witness (pUV0, pXY0) satisfies C_GK(U;V) = 0, admits no scalar Markov chain X - U - V - Y, and admits exact zero-divergence block simulation at every block length n >= 2 via explicit partitions at n = 2 and n = 3 plus block concatenation, refuting Conjecture 1 at arbitrary universes while verifying the converse analog simulation direction. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1906-06970-exact-block-simulation",
   "upload_type": "software",
   "access_right": "open",

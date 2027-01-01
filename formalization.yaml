@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Exact Block Simulation Without Communication: Disproof of a Conjecture of Berg, Shayevitz, Kim, and Wang"
+  name: "Refutation of Distributed Source Simulation Conjecture 1"
   description: "Pure-kernel Lean 4.35 + Mathlib formalization refuting Conjecture 1 of Berg, Shayevitz, Kim, and Wang (arXiv:1906.06970v1) on distributed source simulation without communication, proving all 6 of 6 compared theorems unconditionally (zero sorry in the proved solution and library, zero native_decide, standard axioms only). For the source U ~ (1/8, 3/8, 4/8) observed through an erasure channel of probability 1/100000 and target X ~ (1/4, 3/4) observed through an erasure channel of probability 1/16, we prove C_GK(U;V) = 0 (witness_zero_gk), no scalar Markov chain X - U - V - Y realizes the target (witness_not_markovRealizable), exact zero-divergence block simulation holds at every block length n >= 2 via explicit partitions at n = 2 and n = 3 plus block concatenation (witness_exactSimulable, witness_simulable), yielding a universe-polymorphic refutation (not_conjecture_1), together with the converse analog simulation direction (markovRealizable_imp_simulable). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1906-06970-exact-block-simulation"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["94A17", "94A15"]
 
 sources:
-  - title: "Exact Block Simulation Without Communication: Disproof of a Conjecture of Berg, Shayevitz, Kim, and Wang"
+  - title: "Refutation of Distributed Source Simulation Conjecture 1"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25369458"
